@@ -16,7 +16,7 @@ ARTICLES = [
       "A cooperativa tambem investe na automacao da rede, com instalacao de equipamentos de telecomando e monitoramento remoto que permitem identificar e resolver interrupcoes com maior agilidade.",
       "Os investimentos sao aprovados pelos cooperados em assembleia geral, seguindo o modelo de governanca democratica que e marca registrada do cooperativismo."
     ],
-    "quote": {"text": "Investir na infraestrutura e investir no desenvolvimento das nossas comunidades.", "author": "Volnei Bagiotto", "role": "Presidente da Coprel"},
+    "quote": {"text": "Investir na infraestrutura e investir no desenvolvimento das nossas comunidades.", "author": "Janio Vital Stefanello", "role": "Presidente da Coprel"},
     "related": ["pch-jacui", "sandbox-tarifario"],
   },
   {
@@ -203,7 +203,7 @@ ARTICLES = [
       "Durante a assembleia, sao apresentados os investimentos realizados, os resultados financeiros e os planos para o proximo periodo. Os cooperados tambem votam sobre a destinacao das sobras liquidas.",
       "A participacao dos cooperados nas assembleias e incentivada pela Coprel como um exercicio fundamental de cidadania cooperativista."
     ],
-    "quote": {"text": "A assembleia e o momento em que cada cooperado exerce seu papel de dono do negocio.", "author": "Volnei Bagiotto", "role": "Presidente da Coprel"},
+    "quote": {"text": "A assembleia e o momento em que cada cooperado exerce seu papel de dono do negocio.", "author": "Janio Vital Stefanello", "role": "Presidente da Coprel"},
     "related": ["auxilio-peculio", "conselho-consultivo"],
   },
   {

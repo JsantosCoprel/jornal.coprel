@@ -35,12 +35,12 @@ ARTICLES = [
     "body": [
       "A Coprel destina R$ 100 milhões em investimentos no sistema elétrico em 2025, contemplando ampliação, manutenção e modernização da infraestrutura de distribuição de energia nos mais de 70 municípios da área de atuação da cooperativa no Rio Grande do Sul.",
       "Os recursos são direcionados para a construção de novas linhas de distribuição, instalação de transformadores, modernização de subestações e reforço da rede elétrica rural e urbana. O objetivo é garantir a qualidade e a confiabilidade do fornecimento de energia para os mais de 60 mil cooperados.",
-      "\"Investir na infraestrutura é investir no desenvolvimento das nossas comunidades. Cada quilômetro de rede nova ou modernizada significa mais qualidade de vida para os cooperados\", destaca o presidente da Coprel, Volnei Bagiotto.",
+      "\"Investir na infraestrutura é investir no desenvolvimento das nossas comunidades. Cada quilômetro de rede nova ou modernizada significa mais qualidade de vida para os cooperados\", destaca o presidente da Coprel, Jânio Vital Stefanello.",
       "Entre os projetos prioritários estão a ampliação da capacidade de subestações em municípios com crescimento acelerado da demanda, especialmente nas regiões com expansão do agronegócio e da agroindústria.",
       "A cooperativa também investe na automação da rede, com instalação de equipamentos de telecomando e monitoramento remoto que permitem identificar e resolver interrupções com maior agilidade.",
       "Os investimentos são aprovados pelos cooperados em assembleia geral, seguindo o modelo de governança democrática que é marca registrada do cooperativismo."
     ],
-    "quote": {"text": "Investir na infraestrutura é investir no desenvolvimento das nossas comunidades.", "author": "Volnei Bagiotto", "role": "Presidente da Coprel"},
+    "quote": {"text": "Investir na infraestrutura é investir no desenvolvimento das nossas comunidades.", "author": "Jânio Vital Stefanello", "role": "Presidente da Coprel"},
     "section_color": None,
     "related": ["pch-jacui", "sandbox-tarifario"],
   },
@@ -248,10 +248,10 @@ ARTICLES = [
       "A Assembleia Geral Ordinária da Coprel reúne cooperados de toda a área de atuação para apresentação dos resultados do exercício, prestação de contas da diretoria e deliberações sobre os rumos da cooperativa.",
       "O momento é a expressão máxima da democracia cooperativista: cada cooperado tem direito a um voto, independentemente do volume de consumo ou do tamanho de sua propriedade.",
       "Durante a assembleia, são apresentados os investimentos realizados, os resultados financeiros e os planos para o próximo período. Os cooperados também votam sobre a destinação das sobras líquidas.",
-      "\"A assembleia é o momento em que cada cooperado exerce seu papel de dono do negócio. É a governança democrática em ação\", destaca o presidente Volnei Bagiotto.",
+      "\"A assembleia é o momento em que cada cooperado exerce seu papel de dono do negócio. É a governança democrática em ação\", destaca o presidente Jânio Vital Stefanello.",
       "A participação dos cooperados nas assembleias é incentivada pela Coprel como um exercício fundamental de cidadania cooperativista."
     ],
-    "quote": {"text": "A assembleia é o momento em que cada cooperado exerce seu papel de dono do negócio.", "author": "Volnei Bagiotto", "role": "Presidente da Coprel"},
+    "quote": {"text": "A assembleia é o momento em que cada cooperado exerce seu papel de dono do negócio.", "author": "Jânio Vital Stefanello", "role": "Presidente da Coprel"},
     "section_color": None,
     "related": ["auxilio-peculio", "conselho-consultivo"],
   },
@@ -322,7 +322,7 @@ ARTICLES = [
 # Palavra da Presidência
 PALAVRA_PRESIDENCIA = {
     "title": "Palavra da Presidência",
-    "author": "Volnei Bagiotto",
+    "author": "Jânio Vital Stefanello",
     "role": "Presidente da Coprel",
     "body": [
         "Prezados cooperados e cooperadas,",
