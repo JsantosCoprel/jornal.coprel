@@ -6,6 +6,8 @@ HERE = pathlib.Path(__file__).parent
 logo_b64 = (HERE / "logo_b64.txt").read_text().strip()
 cw_json  = (HERE / "cw_data.json").read_text().strip()
 
+from svg_illustrations import svg_art, ARTICLE_SVG_MAP
+
 NAVY  = "#1B1464"
 LIME  = "#C5E505"
 PAPER = "#FAF7F0"
@@ -25,6 +27,7 @@ ARTICLES = [
     "byline": "Redação Jornal Coprel",
     "img_class": "energia",
     "img_label": "Nova identidade visual da Coprel",
+    "img_url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&h=450&fit=crop",
     "lead": "Com um espírito de evolução permanente, a Coprel reafirmou seu compromisso com a inovação ao apresentar sua nova identidade visual e verbal em um evento marcante na sede social em Ibirubá.",
     "body": [
       "Com um espírito de evolução permanente, a Coprel reafirmou seu compromisso com a inovação ao apresentar sua nova identidade visual e verbal em um evento marcante na sede social em Ibirubá. A apresentação reuniu mais de 150 casais de conselheiros consultivos de toda a área de atuação da cooperativa, além de representantes da imprensa regional.",
@@ -43,6 +46,7 @@ ARTICLES = [
     "byline": "Mercado de Energia",
     "img_class": "energia",
     "img_label": "Leilão de Energia Cooperativo",
+    "img_url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=450&fit=crop",
     "lead": "O Leilão de Compra de Energia Elétrica nº 02/2026 reúne Coprel, Cooperluz, Cermissões, Certhil e Creral como compradoras.",
     "body": [
       "A atuação conjunta das cooperativas gaúchas ganhou uma nova frente no mercado de energia. O Leilão de Compra de Energia Elétrica nº 02/2026 reúne Coprel, Cooperluz, Cermissões, Certhil e Creral como compradoras, buscando contratação de energia para atendimento dos seus mercados entre setembro e dezembro de 2026.",
@@ -59,6 +63,7 @@ ARTICLES = [
     "byline": "Desenvolvimento Regional",
     "img_class": "energia",
     "img_label": "Investimentos da Coprel",
+    "img_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=450&fit=crop",
     "lead": "Com sede em Ibirubá e atendendo a 72 cidades do RS, a Coprel estima investimentos de aproximadamente R$ 193,5 milhões.",
     "body": [
       "Com sede em Ibirubá e atendendo a 72 cidades do Rio Grande do Sul, a Coprel estima investimentos de aproximadamente R$ 193,5 milhões. Os valores são validados pelos conselhos da cooperativa, reforçando o modelo de governança participativa.",
@@ -77,6 +82,7 @@ ARTICLES = [
     "byline": "Setor Elétrico Cooperativo",
     "img_class": "energia",
     "img_label": "Geração de energia cooperativa",
+    "img_url": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&h=450&fit=crop",
     "lead": "O cooperativismo brasileiro consolida sua presença no setor elétrico com 1.017 cooperativas gerando eletricidade.",
     "body": [
       "O cooperativismo brasileiro consolida sua presença no setor elétrico. Um levantamento identificou 1.017 cooperativas com geração própria de eletricidade, 111 a mais que em 2024, distribuídas em 6.503 empreendimentos pelo país. Ao longo de 2026, novos investimentos ampliaram essa infraestrutura.",
@@ -94,6 +100,7 @@ ARTICLES = [
     "byline": "Coprel Geração",
     "img_class": "energia",
     "img_label": "PCH Santo Antônio do Jacuí",
+    "img_url": "https://images.unsplash.com/photo-1504275107627-0c2ba7a43dba?w=800&h=450&fit=crop",
     "lead": "A Coprel avança na conclusão da PCH Santo Antônio do Jacuí, ampliando o parque de 12 pequenas centrais hidrelétricas.",
     "body": [
       "A Coprel avança na conclusão das obras da PCH Santo Antônio do Jacuí, ampliando o parque de 12 pequenas centrais hidrelétricas. O investimento reforça a estratégia de diversificação da matriz de geração, que combina fontes hídricas com projetos em energias renováveis.",
@@ -110,6 +117,7 @@ ARTICLES = [
     "byline": "Sustentabilidade",
     "img_class": "energia",
     "img_label": "Energia renovável no RS",
+    "img_url": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&h=450&fit=crop",
     "lead": "O diretor Mateus Stefanello reforçou o compromisso da Coprel com energia limpa durante a Jornada Nacional de Inovação.",
     "body": [
       "O diretor Mateus Stefanello reforçou o compromisso da Coprel com a transição energética durante a Jornada Nacional de Inovação da Indústria, promovida por Instituto Agregar, Instituto Aliança Empresarial, Sistema FIERGS e CNI.",
@@ -126,6 +134,7 @@ ARTICLES = [
     "byline": "Cooperativismo Gaúcho",
     "img_class": "comunidade",
     "img_label": "Cooperativas gaúchas",
+    "img_url": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=450&fit=crop",
     "lead": "As cooperativas de distribuição de energia atuam na zona rural de 369 municípios gaúchos, alcançando 75% do estado.",
     "body": [
       "As cooperativas de distribuição de energia atuam na zona rural de 369 municípios gaúchos, alcançando 75% do estado e beneficiando diretamente mais de 1 milhão de pessoas. Com 72 sedes municipais, essas cooperativas são o alicerce da infraestrutura no interior do Rio Grande do Sul.",
@@ -143,6 +152,7 @@ ARTICLES = [
     "byline": "Expansão Rural",
     "img_class": "telecom",
     "img_label": "Fibra óptica no interior de Tapejara",
+    "img_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=450&fit=crop",
     "lead": "Em parceria com a Prefeitura de Tapejara, a Coprel Telecom oficializou a chegada da internet de fibra óptica de alta velocidade ao meio rural.",
     "body": [
       "Em parceria com a Prefeitura de Tapejara, a Coprel Telecom oficializou a chegada da internet de fibra óptica de alta velocidade ao meio rural do município. O programa Conecta Tapejara contou com investimento conjunto de R$ 4 milhões, sendo R$ 2 milhões do município e R$ 2 milhões da cooperativa.",
@@ -160,6 +170,7 @@ ARTICLES = [
     "byline": "Infraestrutura",
     "img_class": "telecom",
     "img_label": "Parceria Algar e Coprel",
+    "img_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=450&fit=crop",
     "lead": "Algar Telecom e Coprel Telecom firmaram parceria para aumentar a capacidade de rede de fibra óptica na região Sul.",
     "body": [
       "As operadoras regionais Algar Telecom e Coprel Telecom firmaram parceria para aumentar a capacidade de rede de fibra óptica na região Sul. A Algar fornecerá transporte de dados através de tecnologia DWDM, que otimiza o uso da fibra óptica.",
@@ -176,6 +187,7 @@ ARTICLES = [
     "byline": "Inclusão Digital",
     "img_class": "telecom",
     "img_label": "Inclusão digital no RS",
+    "img_url": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=800&h=450&fit=crop",
     "lead": "O BNDES aprovou financiamento de R$ 32 milhões para a Coprel Telecom levar banda larga a áreas rurais do RS.",
     "body": [
       "O BNDES aprovou financiamento de R$ 32 milhões para a Coprel Telecom levar banda larga a áreas rurais no Rio Grande do Sul. O projeto prevê a construção de 410 km de rede de fibra óptica para escolas e 82 km de rede de alta capacidade.",
@@ -192,6 +204,7 @@ ARTICLES = [
     "byline": "Inclusão Digital",
     "img_class": "telecom",
     "img_label": "Fibra óptica em Não-Me-Toque",
+    "img_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&h=450&fit=crop",
     "lead": "A Coprel Telecom avança na universalização da internet de fibra óptica em Não-Me-Toque, levando conectividade de alta velocidade.",
     "body": [
       "A Coprel Telecom avança na universalização da internet de fibra óptica em Não-Me-Toque, levando conectividade de alta velocidade a toda a área urbana e rural do município.",
@@ -207,6 +220,7 @@ ARTICLES = [
     "byline": "Novos Serviços",
     "img_class": "telecom",
     "img_label": "Watch TV Coprel Telecom",
+    "img_url": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=450&fit=crop",
     "lead": "A Coprel Telecom amplia seu portfólio com a Watch TV, serviço de TV por assinatura transmitido pela mesma rede de fibra óptica.",
     "body": [
       "A Coprel Telecom amplia seu portfólio com a Watch TV, serviço de TV por assinatura transmitido pela mesma rede de fibra óptica que entrega internet de alta velocidade. O serviço oferece canais ao vivo e conteúdo sob demanda.",
@@ -224,6 +238,7 @@ ARTICLES = [
     "byline": "Responsabilidade Social",
     "img_class": "comunidade",
     "img_label": "Conexão do Bem - 8ª edição",
+    "img_url": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&h=450&fit=crop",
     "lead": "A campanha Conexão do Bem da Coprel Telecom chega à sua 8ª edição, consolidando-se como uma das principais ações solidárias.",
     "body": [
       "A campanha Conexão do Bem da Coprel Telecom chega à sua 8ª edição, consolidando-se como uma das principais ações solidárias da cooperativa. A iniciativa beneficia entidades assistenciais nas comunidades atendidas pela Coprel, mobilizando cooperados e colaboradores em torno de causas sociais.",
@@ -240,6 +255,7 @@ ARTICLES = [
     "byline": "Cooperativismo",
     "img_class": "comunidade",
     "img_label": "Assembleia de cooperados",
+    "img_url": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&h=450&fit=crop",
     "lead": "O modelo de governança da Coprel se destaca pela participação ativa dos cooperados nas decisões estratégicas.",
     "body": [
       "O modelo de governança da Coprel se destaca pela participação ativa dos cooperados nas decisões estratégicas. Mais de 150 casais de conselheiros consultivos, eleitos em seus municípios, se reúnem anualmente em Ibirubá.",
@@ -255,6 +271,7 @@ ARTICLES = [
     "byline": "Promoções",
     "img_class": "telecom",
     "img_label": "Flash Black Coprel Telecom",
+    "img_url": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=800&h=450&fit=crop",
     "lead": "A Coprel Telecom encerrou com sucesso a campanha Flash Black, promoção com condições diferenciadas e sorteios.",
     "body": [
       "A Coprel Telecom encerrou com sucesso a campanha Flash Black, promoção especial que ofereceu condições diferenciadas para clientes, com sorteios semanais e benefícios exclusivos.",
@@ -270,6 +287,7 @@ ARTICLES = [
     "byline": "Fim de Ano",
     "img_class": "comunidade",
     "img_label": "Virada Prime Coprel",
+    "img_url": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=800&h=450&fit=crop",
     "lead": "A Coprel Telecom apresentou a Virada Prime, campanha de fim de ano que reforça a importância da conexão familiar.",
     "body": [
       "A Coprel Telecom apresentou a Virada Prime, campanha de fim de ano que reforça a importância da conexão para reunir quem você ama, com ofertas especiais em planos de internet.",
@@ -285,6 +303,7 @@ ARTICLES = [
     "byline": "Parcerias",
     "img_class": "comunidade",
     "img_label": "Intercooperação Coprel e Cerfox",
+    "img_url": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800&h=450&fit=crop",
     "lead": "A Coprel firmou acordo de intercooperação com a Cerfox, ampliando o alcance dos serviços de telecomunicações.",
     "body": [
       "A Coprel firmou acordo de intercooperação com a Cerfox, ampliando o alcance dos serviços de telecomunicações em comunidades rurais. A parceria exemplifica como o sistema cooperativo pode unir forças para beneficiar seus associados.",
@@ -302,6 +321,7 @@ ARTICLES = [
     "byline": "Transformação Digital",
     "img_class": "inovacao",
     "img_label": "Power BI na Coprel",
+    "img_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=450&fit=crop",
     "lead": "A Coprel adotou as soluções Power BI e Fabric da Microsoft, transformando a forma como analisa seus dados operacionais.",
     "body": [
       "A Coprel adotou as soluções Power BI e Fabric da Microsoft, em projeto realizado pela White Cube. A implementação transformou a forma como a cooperativa analisa seus dados operacionais.",
@@ -319,6 +339,7 @@ ARTICLES = [
     "byline": "Gestão Empresarial",
     "img_class": "inovacao",
     "img_label": "Projeto LINKA",
+    "img_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=450&fit=crop",
     "lead": "A Coprel inicia o LINKA, projeto de implementação do ERP SAP S/4HANA, marcando nova fase de operação.",
     "body": [
       "A Coprel inicia oficialmente o LINKA, projeto de implementação do ERP SAP S/4HANA. O movimento estratégico marca uma nova fase de operação, buscando maior integração entre áreas e modernização de processos.",
@@ -335,6 +356,7 @@ ARTICLES = [
     "byline": "Eventos do Setor",
     "img_class": "inovacao",
     "img_label": "Evento de infraestrutura",
+    "img_url": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=450&fit=crop",
     "lead": "A Coprel marcou presença em um dos principais eventos de infraestrutura de internet, apresentando solução própria.",
     "body": [
       "A Coprel marcou presença em um dos principais eventos brasileiros de infraestrutura de internet, apresentando uma solução inovadora desenvolvida pela cooperativa. A participação reforça o posicionamento como referência em tecnologia.",
@@ -350,6 +372,7 @@ ARTICLES = [
     "byline": "Tecnologia e Segurança",
     "img_class": "inovacao",
     "img_label": "Segurança digital",
+    "img_url": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=450&fit=crop",
     "lead": "Mantenha o sistema atualizado, use senha forte e biometria, e ative a verificação em duas etapas.",
     "body": [
       "A segurança digital é fundamental em um mundo cada vez mais conectado. Confira dicas essenciais para proteger seu celular e seus dados pessoais:",
@@ -454,7 +477,8 @@ h4.sub-title{font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(
 .img-placeholder.telecom{background:linear-gradient(135deg,#0d0b3e 0%,#1B1464 50%,#00b4d8 100%)}
 .img-placeholder.comunidade{background:linear-gradient(135deg,#1B1464 0%,#4a3fb5 50%,#C5E505 100%)}
 .img-placeholder.inovacao{background:linear-gradient(135deg,#0a0832 0%,#1B1464 40%,#00d4aa 100%)}
-.img-placeholder span{color:rgba(255,255,255,.85);font-size:.85rem;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.4);z-index:1;text-align:center;padding:.5rem}
+.img-placeholder svg{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0}
+.img-placeholder span{color:rgba(255,255,255,.95);font-size:.85rem;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6);z-index:1;text-align:center;padding:.4rem .8rem;position:relative;background:rgba(0,0,0,.4);border-radius:4px;backdrop-filter:blur(2px)}
 /* Preview cards */
 .preview-card{cursor:pointer;padding:1rem;border:1px solid var(--rule);border-radius:8px;margin-bottom:1rem;transition:all .2s;background:var(--paper)}
 .preview-card:hover{border-color:var(--navy);box-shadow:0 2px 12px rgba(27,20,100,.1);transform:translateY(-2px)}
@@ -598,11 +622,13 @@ body.dark .related-card h5{color:#ccc}
 
 # ── HTML GENERATORS ────────────────────────────────────────────
 
-def img_placeholder(cls, label):
-    return f'<div class="img-placeholder {cls}"><span>{label}</span></div>'
+def img_placeholder(cls, label, url=None, art_id=None):
+    theme = ARTICLE_SVG_MAP.get(art_id, cls)
+    illustration = svg_art(theme, label)
+    return f'<div class="img-placeholder {cls}">{illustration}<span>{label}</span></div>'
 
 def build_preview_featured(art):
-    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""))
+    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""), art.get("img_url"), art.get("id"))
     sub = f'<div class="lead-subtitle">{art.get("subtitle","")}</div>' if art.get("subtitle") else ""
     return f'''<div class="preview-featured" onclick="openArticle('{art['id']}')">
       <h2 class="section-title">{art['title']}</h2>
@@ -614,7 +640,7 @@ def build_preview_featured(art):
     </div>'''
 
 def build_preview_card(art):
-    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""))
+    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""), art.get("img_url"), art.get("id"))
     return f'''<div class="preview-card" onclick="openArticle('{art['id']}')">
       <div class="preview-img">{img}</div>
       <h3 class="article-title">{art['title']}</h3>
@@ -624,7 +650,7 @@ def build_preview_card(art):
     </div>'''
 
 def build_full_article(art):
-    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""))
+    img = img_placeholder(art.get("img_class","energia"), art.get("img_label",""), art.get("img_url"), art.get("id"))
     sub = f'<div class="lead-subtitle">{art.get("subtitle","")}</div>' if art.get("subtitle") else ""
     paras = "".join(f"<p>{p}</p>" for p in art["body"])
     section_name = dict(SECTIONS).get(art["section"], art["section"])

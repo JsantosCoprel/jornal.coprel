@@ -74,7 +74,8 @@ h4.sub-title{font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(
 .img-placeholder.telecom{background:linear-gradient(135deg,#0d0b3e 0%,#1B1464 50%,#00b4d8 100%)}
 .img-placeholder.comunidade{background:linear-gradient(135deg,#1B1464 0%,#4a3fb5 50%,#C5E505 100%)}
 .img-placeholder.inovacao{background:linear-gradient(135deg,#0a0832 0%,#1B1464 40%,#00d4aa 100%)}
-.img-placeholder span{color:rgba(255,255,255,.85);font-size:.85rem;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.4);z-index:1;text-align:center;padding:.5rem}
+.img-placeholder svg{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0}
+.img-placeholder span{color:rgba(255,255,255,.95);font-size:.85rem;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.6);z-index:1;text-align:center;padding:.4rem .8rem;position:relative;background:rgba(0,0,0,.4);border-radius:4px;backdrop-filter:blur(2px)}
 /* Preview cards */
 .preview-card{cursor:pointer;padding:1rem;border:1px solid var(--rule);border-radius:8px;margin-bottom:1rem;transition:all .2s;background:var(--paper)}
 .preview-card:hover{border-color:var(--navy);box-shadow:0 2px 12px rgba(27,20,100,.1);transform:translateY(-2px)}
@@ -241,19 +242,50 @@ body.dark .related-card h5{color:#ccc}
       <h2 class="section-title">Coprel apresenta nova identidade visual e reforça conexão com o cooperado</h2>
       <div class="lead-subtitle">Nova marca foi revelada em evento com conselheiros e imprensa na sede social em Ibirubá, no dia 24 de novembro</div>
       <div class="byline">Redação Jornal Coprel</div>
-      <div class="preview-img"><div class="img-placeholder energia"><span>Nova identidade visual da Coprel</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge1)"/>
+<rect x="80" y="60" width="640" height="330" rx="12" fill="#fff" opacity=".08"/>
+<circle cx="400" cy="160" r="60" fill="#C5E505" opacity=".2"/><circle cx="400" cy="160" r="40" fill="#C5E505" opacity=".3"/>
+<text x="400" y="170" fill="#C5E505" font-size="36" font-family="sans-serif" text-anchor="middle" font-weight="bold">C</text>
+<rect x="200" y="250" width="400" height="4" rx="2" fill="#C5E505" opacity=".5"/>
+<rect x="250" y="270" width="300" height="3" rx="1.5" fill="#fff" opacity=".15"/>
+<rect x="280" y="285" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<circle cx="180" cy="350" r="8" fill="#C5E505" opacity=".3"/><circle cx="400" cy="350" r="8" fill="#C5E505" opacity=".3"/><circle cx="620" cy="350" r="8" fill="#C5E505" opacity=".3"/>
+<rect x="160" y="346" width="480" height="1" fill="#C5E505" opacity=".15"/>
+</svg><span>Nova identidade visual da Coprel</span></div></div>
       <div class="preview-lead"><p>Com um espírito de evolução permanente, a Coprel reafirmou seu compromisso com a inovação ao apresentar sua nova identidade visual e verbal em um evento marcante na sede social em Ibirubá.</p></div>
       <span class="read-more">Leia a matéria completa</span>
     </div>
     <div class="grid-23">
       <div><div class="preview-card" onclick="openArticle('leilao-energia')">
-      <div class="preview-img"><div class="img-placeholder energia"><span>Leilão de Energia Cooperativo</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge2" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0d0b3e"/><stop offset="60%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge2)"/>
+<rect x="0" y="350" width="800" height="100" fill="#0a0832"/>
+<path d="M0 360 Q200 340 400 355 Q600 370 800 350 L800 450 L0 450Z" fill="#0d0b3e"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="200" y1="80" x2="200" y2="350"/><line x1="600" y1="80" x2="600" y2="350"/>
+<line x1="180" y1="80" x2="220" y2="80"/><line x1="580" y1="80" x2="620" y2="80"/>
+<line x1="170" y1="120" x2="230" y2="120"/><line x1="570" y1="120" x2="630" y2="120"/>
+<path d="M200 100 Q400 70 600 100" stroke-width="3"/><path d="M200 140 Q400 110 600 140" stroke-width="2"/>
+<path d="M200 180 Q400 150 600 180" stroke-width="1.5"/>
+</g>
+<circle cx="400" cy="85" r="20" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".4"><circle cx="150" cy="400" r="2"/><circle cx="300" cy="390" r="2"/><circle cx="500" cy="395" r="2"/><circle cx="650" cy="405" r="2"/><circle cx="750" cy="398" r="2"/></g>
+</svg><span>Leilão de Energia Cooperativo</span></div></div>
       <h3 class="article-title">Cooperativas gaúchas realizam leilão conjunto para compra de energia</h3>
       <div class="byline">Mercado de Energia</div>
       <div class="preview-lead">O Leilão de Compra de Energia Elétrica nº 02/2026 reúne Coprel, Cooperluz, Cermissões, Certhil e Creral como compradoras.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('investimentos')">
-      <div class="preview-img"><div class="img-placeholder energia"><span>Investimentos da Coprel</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505"><rect x="100" y="280" width="60" height="120" rx="4"/><rect x="200" y="220" width="60" height="180" rx="4"/><rect x="300" y="160" width="60" height="240" rx="4"/><rect x="400" y="120" width="60" height="280" rx="4"/><rect x="500" y="90" width="60" height="310" rx="4"/><rect x="600" y="60" width="60" height="340" rx="4"/></g>
+<polyline points="130,270 230,210 330,150 430,110 530,80 630,50" stroke="#C5E505" stroke-width="3" fill="none" opacity=".7"/>
+<g fill="#C5E505" opacity=".8"><circle cx="130" cy="270" r="5"/><circle cx="230" cy="210" r="5"/><circle cx="330" cy="150" r="5"/><circle cx="430" cy="110" r="5"/><circle cx="530" cy="80" r="5"/><circle cx="630" cy="50" r="5"/></g>
+<text x="400" y="420" fill="#fff" font-size="14" font-family="sans-serif" text-anchor="middle" opacity=".3">R$ 193,5 milhões em investimentos</text>
+</svg><span>Investimentos da Coprel</span></div></div>
       <h3 class="article-title">Coprel prevê mais de R$ 193 milhões em investimentos</h3>
       <div class="byline">Desenvolvimento Regional</div>
       <div class="preview-lead">Com sede em Ibirubá e atendendo a 72 cidades do RS, a Coprel estima investimentos de aproximadamente R$ 193,5 milhões.</div>
@@ -273,24 +305,72 @@ body.dark .related-card h5{color:#ccc}
       <h2 class="section-title">Cooperativas expandem geração própria e alcançam 711 MW no Brasil</h2>
       <div class="lead-subtitle">Levantamento aponta mais de mil cooperativas com geração própria de eletricidade em 6.503 empreendimentos</div>
       <div class="byline">Setor Elétrico Cooperativo</div>
-      <div class="preview-img"><div class="img-placeholder energia"><span>Geração de energia cooperativa</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gs1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a237e"/><stop offset="100%" stop-color="#0d0b3e"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#gs1)"/>
+<circle cx="650" cy="80" r="50" fill="#C5E505" opacity=".2"/><circle cx="650" cy="80" r="30" fill="#C5E505" opacity=".3"/>
+<g transform="translate(150,150)" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".7">
+<rect x="0" y="0" width="120" height="80" rx="3"/><rect x="130" y="0" width="120" height="80" rx="3"/><rect x="260" y="0" width="120" height="80" rx="3"/>
+<rect x="0" y="90" width="120" height="80" rx="3"/><rect x="130" y="90" width="120" height="80" rx="3"/><rect x="260" y="90" width="120" height="80" rx="3"/>
+<line x1="60" y1="0" x2="60" y2="80"/><line x1="190" y1="0" x2="190" y2="80"/><line x1="320" y1="0" x2="320" y2="80"/>
+<line x1="60" y1="90" x2="60" y2="170"/><line x1="190" y1="90" x2="190" y2="170"/><line x1="320" y1="90" x2="320" y2="170"/>
+</g>
+<g stroke="#C5E505" stroke-width="1" opacity=".3"><line x1="650" y1="80" x2="600" y2="150"/><line x1="650" y1="80" x2="550" y2="200"/><line x1="650" y1="80" x2="500" y2="250"/></g>
+<rect x="0" y="380" width="800" height="70" fill="#0a0832" opacity=".5"/>
+</svg><span>Geração de energia cooperativa</span></div></div>
       <div class="preview-lead"><p>O cooperativismo brasileiro consolida sua presença no setor elétrico com 1.017 cooperativas gerando eletricidade.</p></div>
       <span class="read-more">Leia a matéria completa</span>
     </div>
     <div class="grid-2"><div class="preview-card" onclick="openArticle('pch-jacui')">
-      <div class="preview-img"><div class="img-placeholder energia"><span>PCH Santo Antônio do Jacuí</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<path d="M0 200 Q200 180 400 200 Q600 220 800 190 L800 450 L0 450Z" fill="#1B1464" opacity=".5"/>
+<path d="M0 250 Q200 230 400 250 Q600 270 800 240 L800 450 L0 450Z" fill="#1B1464" opacity=".8"/>
+<rect x="250" y="120" width="300" height="200" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<rect x="260" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<rect x="360" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<rect x="460" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<path d="M300 320 Q350 360 400 320 Q450 280 500 320" stroke="#C5E505" stroke-width="2" fill="none" opacity=".4"/>
+<path d="M280 340 Q350 380 420 340 Q490 300 560 340" stroke="#C5E505" stroke-width="1.5" fill="none" opacity=".3"/>
+<g fill="#C5E505" opacity=".2"><circle cx="150" cy="300" r="30"/><circle cx="650" cy="280" r="25"/></g>
+</svg><span>PCH Santo Antônio do Jacuí</span></div></div>
       <h3 class="article-title">PCH Santo Antônio do Jacuí: nova usina reforça geração da Coprel</h3>
       <div class="byline">Coprel Geração</div>
       <div class="preview-lead">A Coprel avança na conclusão da PCH Santo Antônio do Jacuí, ampliando o parque de 12 pequenas centrais hidrelétricas.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('transicao-energetica')">
-      <div class="preview-img"><div class="img-placeholder energia"><span>Energia renovável no RS</span></div></div>
+      <div class="preview-img"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gw1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a237e"/><stop offset="70%" stop-color="#1B1464"/><stop offset="100%" stop-color="#0d0b3e"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#gw1)"/>
+<rect x="0" y="380" width="800" height="70" fill="#0a0832" opacity=".6"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="250" y1="100" x2="250" y2="380"/><line x1="550" y1="120" x2="550" y2="380"/>
+<path d="M250 100 L200 40 Q250 60 280 50" stroke-width="2.5"/><path d="M250 100 L310 50 Q260 70 290 80" stroke-width="2.5"/><path d="M250 100 L230 170 Q245 130 220 120" stroke-width="2.5"/>
+<path d="M550 120 L500 60 Q550 80 580 70" stroke-width="2"/><path d="M550 120 L610 70 Q560 90 590 100" stroke-width="2"/><path d="M550 120 L530 190 Q545 150 520 140" stroke-width="2"/>
+</g>
+<circle cx="250" cy="100" r="6" fill="#C5E505" opacity=".5"/><circle cx="550" cy="120" r="5" fill="#C5E505" opacity=".5"/>
+<path d="M0 390 Q100 370 200 385 Q300 400 400 388 Q500 376 600 390 Q700 404 800 392" stroke="#C5E505" stroke-width="1" fill="none" opacity=".2"/>
+</svg><span>Energia renovável no RS</span></div></div>
       <h3 class="article-title">Transição energética: cooperativas lideram caminho verde</h3>
       <div class="byline">Sustentabilidade</div>
       <div class="preview-lead">O diretor Mateus Stefanello reforçou o compromisso da Coprel com energia limpa durante a Jornada Nacional de Inovação.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('cooperativas-infraestrutura')">
-      <div class="preview-img"><div class="img-placeholder comunidade"><span>Cooperativas gaúchas</span></div></div>
+      <div class="preview-img"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge2" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0d0b3e"/><stop offset="60%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge2)"/>
+<rect x="0" y="350" width="800" height="100" fill="#0a0832"/>
+<path d="M0 360 Q200 340 400 355 Q600 370 800 350 L800 450 L0 450Z" fill="#0d0b3e"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="200" y1="80" x2="200" y2="350"/><line x1="600" y1="80" x2="600" y2="350"/>
+<line x1="180" y1="80" x2="220" y2="80"/><line x1="580" y1="80" x2="620" y2="80"/>
+<line x1="170" y1="120" x2="230" y2="120"/><line x1="570" y1="120" x2="630" y2="120"/>
+<path d="M200 100 Q400 70 600 100" stroke-width="3"/><path d="M200 140 Q400 110 600 140" stroke-width="2"/>
+<path d="M200 180 Q400 150 600 180" stroke-width="1.5"/>
+</g>
+<circle cx="400" cy="85" r="20" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".4"><circle cx="150" cy="400" r="2"/><circle cx="300" cy="390" r="2"/><circle cx="500" cy="395" r="2"/><circle cx="650" cy="405" r="2"/><circle cx="750" cy="398" r="2"/></g>
+</svg><span>Cooperativas gaúchas</span></div></div>
       <h3 class="article-title">Cooperativas de infraestrutura são referência em distribuição de energia</h3>
       <div class="byline">Cooperativismo Gaúcho</div>
       <div class="preview-lead">As cooperativas de distribuição de energia atuam na zona rural de 369 municípios gaúchos, alcançando 75% do estado.</div>
@@ -305,30 +385,68 @@ body.dark .related-card h5{color:#ccc}
       <h2 class="section-title">Tapejara recebe 288 quilômetros de fibra óptica com investimento de R$ 4 milhões</h2>
       <div class="lead-subtitle">Programa Conecta Tapejara leva internet de alta velocidade ao meio rural, em parceria entre Coprel Telecom e Prefeitura</div>
       <div class="byline">Expansão Rural</div>
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Fibra óptica no interior de Tapejara</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<g stroke-width="2" fill="none" opacity=".5">
+<path d="M0 225 Q200 100 400 225 Q600 350 800 225" stroke="#00b4d8"/><path d="M0 200 Q200 150 400 200 Q600 250 800 200" stroke="#C5E505"/><path d="M0 250 Q200 300 400 250 Q600 200 800 250" stroke="#00b4d8" opacity=".3"/>
+</g>
+<g fill="#C5E505" opacity=".6"><circle cx="100" cy="215" r="4"/><circle cx="250" cy="175" r="4"/><circle cx="400" cy="225" r="6"/><circle cx="550" cy="275" r="4"/><circle cx="700" cy="235" r="4"/></g>
+<g fill="#00b4d8" opacity=".3"><circle cx="175" cy="190" r="3"/><circle cx="325" cy="200" r="3"/><circle cx="475" cy="245" r="3"/><circle cx="625" cy="255" r="3"/></g>
+<rect x="350" y="175" width="100" height="100" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".6"/>
+<text x="400" y="232" fill="#C5E505" font-size="28" font-family="sans-serif" text-anchor="middle" opacity=".6">⚡</text>
+</svg><span>Fibra óptica no interior de Tapejara</span></div></div>
       <div class="preview-lead"><p>Em parceria com a Prefeitura de Tapejara, a Coprel Telecom oficializou a chegada da internet de fibra óptica de alta velocidade ao meio rural.</p></div>
       <span class="read-more">Leia a matéria completa</span>
     </div>
     <div class="grid-2"><div class="preview-card" onclick="openArticle('algar-parceria')">
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Parceria Algar e Coprel</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g stroke="#00b4d8" stroke-width="1.5" fill="none" opacity=".3">
+<circle cx="250" cy="200" r="80"/><circle cx="550" cy="200" r="80"/><circle cx="400" cy="200" r="60" stroke="#C5E505"/>
+</g>
+<line x1="250" y1="200" x2="550" y2="200" stroke="#C5E505" stroke-width="2" opacity=".4" stroke-dasharray="8 4"/>
+<circle cx="250" cy="200" r="12" fill="#00b4d8" opacity=".6"/><circle cx="550" cy="200" r="12" fill="#00b4d8" opacity=".6"/><circle cx="400" cy="200" r="8" fill="#C5E505" opacity=".6"/>
+<g fill="#fff" opacity=".1"><rect x="150" y="320" width="200" height="60" rx="6"/><rect x="450" y="320" width="200" height="60" rx="6"/></g>
+</svg><span>Parceria Algar e Coprel</span></div></div>
       <h3 class="article-title">Parceria estratégica com Algar Telecom amplia capacidade de rede</h3>
       <div class="byline">Infraestrutura</div>
       <div class="preview-lead">Algar Telecom e Coprel Telecom firmaram parceria para aumentar a capacidade de rede de fibra óptica na região Sul.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('bndes-fust')">
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Inclusão digital no RS</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505"><rect x="50" y="350" width="120" height="80" rx="4"/><rect x="200" y="320" width="120" height="110" rx="4"/><rect x="350" y="290" width="120" height="140" rx="4"/><rect x="500" y="260" width="120" height="170" rx="4"/><rect x="650" y="230" width="120" height="200" rx="4"/></g>
+<g fill="none" stroke="#00b4d8" stroke-width="1" opacity=".4"><rect x="300" y="80" width="200" height="130" rx="8"/><line x1="320" y1="120" x2="480" y2="120"/><line x1="320" y1="145" x2="460" y2="145"/><line x1="320" y1="170" x2="440" y2="170"/></g>
+<circle cx="400" cy="300" r="30" fill="#C5E505" opacity=".15"/><text x="400" y="308" fill="#C5E505" font-size="20" font-family="sans-serif" text-anchor="middle" opacity=".5">WiFi</text>
+</svg><span>Inclusão digital no RS</span></div></div>
       <h3 class="article-title">BNDES aprova R$ 32 milhões do Fust para Coprel Telecom</h3>
       <div class="byline">Inclusão Digital</div>
       <div class="preview-lead">O BNDES aprovou financiamento de R$ 32 milhões para a Coprel Telecom levar banda larga a áreas rurais do RS.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('nao-me-toque')">
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Fibra óptica em Não-Me-Toque</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<g stroke-width="2" fill="none" opacity=".5">
+<path d="M0 225 Q200 100 400 225 Q600 350 800 225" stroke="#00b4d8"/><path d="M0 200 Q200 150 400 200 Q600 250 800 200" stroke="#C5E505"/><path d="M0 250 Q200 300 400 250 Q600 200 800 250" stroke="#00b4d8" opacity=".3"/>
+</g>
+<g fill="#C5E505" opacity=".6"><circle cx="100" cy="215" r="4"/><circle cx="250" cy="175" r="4"/><circle cx="400" cy="225" r="6"/><circle cx="550" cy="275" r="4"/><circle cx="700" cy="235" r="4"/></g>
+<g fill="#00b4d8" opacity=".3"><circle cx="175" cy="190" r="3"/><circle cx="325" cy="200" r="3"/><circle cx="475" cy="245" r="3"/><circle cx="625" cy="255" r="3"/></g>
+<rect x="350" y="175" width="100" height="100" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".6"/>
+<text x="400" y="232" fill="#C5E505" font-size="28" font-family="sans-serif" text-anchor="middle" opacity=".6">⚡</text>
+</svg><span>Fibra óptica em Não-Me-Toque</span></div></div>
       <h3 class="article-title">Universalização da fibra em Não-Me-Toque</h3>
       <div class="byline">Inclusão Digital</div>
       <div class="preview-lead">A Coprel Telecom avança na universalização da internet de fibra óptica em Não-Me-Toque, levando conectividade de alta velocidade.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('watch-tv')">
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Watch TV Coprel Telecom</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="150" y="60" width="500" height="300" rx="12" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<rect x="170" y="80" width="460" height="260" rx="6" fill="#0a0832"/>
+<polygon points="350,160 350,260 440,210" fill="#C5E505" opacity=".4"/>
+<rect x="300" y="370" width="200" height="8" rx="4" fill="#C5E505" opacity=".2"/>
+<g fill="#C5E505" opacity=".3"><circle cx="250" cy="400" r="4"/><circle cx="400" cy="400" r="4"/><circle cx="550" cy="400" r="4"/></g>
+</svg><span>Watch TV Coprel Telecom</span></div></div>
       <h3 class="article-title">Watch TV: TV por assinatura via fibra</h3>
       <div class="byline">Novos Serviços</div>
       <div class="preview-lead">A Coprel Telecom amplia seu portfólio com a Watch TV, serviço de TV por assinatura transmitido pela mesma rede de fibra óptica.</div>
@@ -343,36 +461,86 @@ body.dark .related-card h5{color:#ccc}
       <h2 class="section-title">Conexão do Bem chega à 8ª edição e mobiliza entidades da região</h2>
       <div class="lead-subtitle">Campanha solidária da Coprel Telecom beneficia entidades assistenciais nas comunidades atendidas</div>
       <div class="byline">Responsabilidade Social</div>
-      <div class="preview-img"><div class="img-placeholder comunidade"><span>Conexão do Bem - 8ª edição</span></div></div>
+      <div class="preview-img"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505">
+<circle cx="300" cy="200" r="60"/><circle cx="500" cy="200" r="60"/><circle cx="400" cy="150" r="50"/>
+</g>
+<g fill="none" stroke="#C5E505" stroke-width="2" opacity=".4">
+<path d="M350 180 Q400 120 450 180 Q500 240 400 300 Q300 240 350 180"/>
+</g>
+<g fill="#C5E505" opacity=".2"><circle cx="150" cy="350" r="20"/><circle cx="250" cy="370" r="15"/><circle cx="550" cy="370" r="15"/><circle cx="650" cy="350" r="20"/></g>
+<line x1="150" y1="350" x2="250" y2="370" stroke="#C5E505" stroke-width="1" opacity=".2"/>
+<line x1="550" y1="370" x2="650" y2="350" stroke="#C5E505" stroke-width="1" opacity=".2"/>
+</svg><span>Conexão do Bem - 8ª edição</span></div></div>
       <div class="preview-lead"><p>A campanha Conexão do Bem da Coprel Telecom chega à sua 8ª edição, consolidando-se como uma das principais ações solidárias.</p></div>
       <span class="read-more">Leia a matéria completa</span>
     </div>
     <div class="grid-3"><div class="preview-card" onclick="openArticle('governanca-cooperativa')">
-      <div class="preview-img"><div class="img-placeholder comunidade"><span>Assembleia de cooperados</span></div></div>
+      <div class="preview-img"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<ellipse cx="400" cy="250" rx="250" ry="80" fill="#0d0b3e" stroke="#C5E505" stroke-width="1.5" opacity=".4"/>
+<g fill="#C5E505" opacity=".3">
+<circle cx="200" cy="230" r="12"/><circle cx="280" cy="195" r="12"/><circle cx="380" cy="185" r="12"/><circle cx="480" cy="195" r="12"/><circle cx="560" cy="230" r="12"/>
+<circle cx="230" cy="290" r="12"/><circle cx="350" cy="310" r="12"/><circle cx="470" cy="310" r="12"/><circle cx="570" cy="280" r="12"/>
+</g>
+<rect x="340" y="100" width="120" height="60" rx="6" fill="#0d0b3e" stroke="#C5E505" stroke-width="1.5" opacity=".5"/>
+<text x="400" y="137" fill="#C5E505" font-size="14" font-family="sans-serif" text-anchor="middle" opacity=".5">COPREL</text>
+</svg><span>Assembleia de cooperados</span></div></div>
       <h3 class="article-title">Governança participativa: o diferencial cooperativo</h3>
       <div class="byline">Cooperativismo</div>
       <div class="preview-lead">O modelo de governança da Coprel se destaca pela participação ativa dos cooperados nas decisões estratégicas.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('flash-black')">
-      <div class="preview-img"><div class="img-placeholder telecom"><span>Flash Black Coprel Telecom</span></div></div>
+      <div class="preview-img"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0a0832"/>
+<rect x="150" y="80" width="500" height="290" rx="16" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<text x="400" y="180" fill="#C5E505" font-size="48" font-family="sans-serif" text-anchor="middle" font-weight="bold" opacity=".5">%</text>
+<rect x="250" y="220" width="300" height="4" rx="2" fill="#C5E505" opacity=".3"/>
+<rect x="280" y="240" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<g fill="#C5E505" opacity=".2"><circle cx="200" cy="120" r="8"/><circle cx="600" cy="120" r="8"/><circle cx="200" cy="330" r="8"/><circle cx="600" cy="330" r="8"/></g>
+</svg><span>Flash Black Coprel Telecom</span></div></div>
       <h3 class="article-title">Flash Black: promoção especial da Coprel Telecom</h3>
       <div class="byline">Promoções</div>
       <div class="preview-lead">A Coprel Telecom encerrou com sucesso a campanha Flash Black, promoção com condições diferenciadas e sorteios.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('virada-prime')">
-      <div class="preview-img"><div class="img-placeholder comunidade"><span>Virada Prime Coprel</span></div></div>
+      <div class="preview-img"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g fill="#C5E505" opacity=".15"><circle cx="200" cy="100" r="40"/><circle cx="600" cy="80" r="30"/><circle cx="400" cy="60" r="25"/></g>
+<g stroke="#C5E505" stroke-width="1.5" opacity=".3" fill="none">
+<path d="M300 350 Q350 200 400 350"/><path d="M400 350 Q450 200 500 350"/><path d="M200 350 Q250 250 300 350"/><path d="M500 350 Q550 250 600 350"/>
+</g>
+<g fill="#C5E505" opacity=".5"><circle cx="300" cy="350" r="3"/><circle cx="400" cy="350" r="3"/><circle cx="500" cy="350" r="3"/><circle cx="200" cy="350" r="3"/><circle cx="600" cy="350" r="3"/></g>
+<text x="400" y="250" fill="#C5E505" font-size="24" font-family="sans-serif" text-anchor="middle" opacity=".3">★</text>
+</svg><span>Virada Prime Coprel</span></div></div>
       <h3 class="article-title">Virada Prime: conexão que reúne a família</h3>
       <div class="byline">Fim de Ano</div>
       <div class="preview-lead">A Coprel Telecom apresentou a Virada Prime, campanha de fim de ano que reforça a importância da conexão familiar.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('intercooperacao-cerfox')">
-      <div class="preview-img"><div class="img-placeholder comunidade"><span>Intercooperação Coprel e Cerfox</span></div></div>
+      <div class="preview-img"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".4">
+<path d="M250 250 Q325 180 400 250 Q475 320 550 250"/>
+<circle cx="250" cy="250" r="40"/><circle cx="550" cy="250" r="40"/>
+</g>
+<circle cx="250" cy="250" r="15" fill="#C5E505" opacity=".2"/><circle cx="550" cy="250" r="15" fill="#C5E505" opacity=".2"/>
+<line x1="250" y1="250" x2="550" y2="250" stroke="#C5E505" stroke-width="1.5" stroke-dasharray="6 4" opacity=".3"/>
+<g fill="#C5E505" opacity=".1"><rect x="150" y="100" width="200" height="80" rx="8"/><rect x="450" y="100" width="200" height="80" rx="8"/></g>
+</svg><span>Intercooperação Coprel e Cerfox</span></div></div>
       <h3 class="article-title">Intercooperação com Cerfox fortalece serviços no interior</h3>
       <div class="byline">Parcerias</div>
       <div class="preview-lead">A Coprel firmou acordo de intercooperação com a Cerfox, ampliando o alcance dos serviços de telecomunicações.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('dicas-seguranca')">
-      <div class="preview-img"><div class="img-placeholder inovacao"><span>Segurança digital</span></div></div>
+      <div class="preview-img"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<rect x="310" y="180" width="180" height="150" rx="10" fill="#0d0b3e" stroke="#C5E505" stroke-width="2" opacity=".5"/>
+<path d="M340 180 L340 140 Q340 90 400 90 Q460 90 460 140 L460 180" fill="none" stroke="#C5E505" stroke-width="3" opacity=".4"/>
+<circle cx="400" cy="255" r="15" fill="#C5E505" opacity=".3"/><rect x="396" y="265" width="8" height="25" rx="4" fill="#C5E505" opacity=".3"/>
+<g stroke="#C5E505" stroke-width="1" opacity=".15" fill="none"><circle cx="400" cy="225" r="100"/><circle cx="400" cy="225" r="150"/><circle cx="400" cy="225" r="200"/></g>
+</svg><span>Segurança digital</span></div></div>
       <h3 class="article-title">Proteja seu celular: dicas de segurança digital</h3>
       <div class="byline">Tecnologia e Segurança</div>
       <div class="preview-lead">Mantenha o sistema atualizado, use senha forte e biometria, e ative a verificação em duas etapas.</div>
@@ -387,18 +555,43 @@ body.dark .related-card h5{color:#ccc}
       <h2 class="section-title">Coprel integra dados com Power BI e Fabric da Microsoft</h2>
       <div class="lead-subtitle">Projeto realizado pela White Cube transforma cultura de dados da cooperativa, com acesso para mais de 180 colaboradores</div>
       <div class="byline">Transformação Digital</div>
-      <div class="preview-img"><div class="img-placeholder inovacao"><span>Power BI na Coprel</span></div></div>
+      <div class="preview-img"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="80" y="40" width="640" height="370" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1" opacity=".4"/>
+<g fill="#C5E505" opacity=".15"><rect x="110" y="70" width="180" height="100" rx="4"/><rect x="310" y="70" width="180" height="100" rx="4"/><rect x="510" y="70" width="180" height="100" rx="4"/></g>
+<g fill="#C5E505" opacity=".2"><rect x="110" y="190" width="580" height="4" rx="2"/><rect x="110" y="210" width="420" height="4" rx="2"/><rect x="110" y="230" width="500" height="4" rx="2"/></g>
+<g fill="#00b4d8" opacity=".2"><rect x="110" y="270" width="60" height="110" rx="3"/><rect x="190" y="300" width="60" height="80" rx="3"/><rect x="270" y="260" width="60" height="120" rx="3"/><rect x="350" y="290" width="60" height="90" rx="3"/><rect x="430" y="250" width="60" height="130" rx="3"/><rect x="510" y="310" width="60" height="70" rx="3"/></g>
+</svg><span>Power BI na Coprel</span></div></div>
       <div class="preview-lead"><p>A Coprel adotou as soluções Power BI e Fabric da Microsoft, transformando a forma como analisa seus dados operacionais.</p></div>
       <span class="read-more">Leia a matéria completa</span>
     </div>
     <div class="grid-2"><div class="preview-card" onclick="openArticle('linka-sap')">
-      <div class="preview-img"><div class="img-placeholder inovacao"><span>Projeto LINKA</span></div></div>
+      <div class="preview-img"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g fill="none" stroke="#C5E505" stroke-width="1.5" opacity=".3">
+<rect x="300" y="150" width="200" height="150" rx="8"/>
+<rect x="80" y="80" width="140" height="90" rx="6"/><rect x="580" y="80" width="140" height="90" rx="6"/>
+<rect x="80" y="280" width="140" height="90" rx="6"/><rect x="580" y="280" width="140" height="90" rx="6"/>
+<line x1="220" y1="125" x2="300" y2="200"/><line x1="580" y1="125" x2="500" y2="200"/>
+<line x1="220" y1="325" x2="300" y2="250"/><line x1="580" y1="325" x2="500" y2="250"/>
+</g>
+<circle cx="400" cy="225" r="20" fill="#C5E505" opacity=".2"/>
+<text x="400" y="232" fill="#C5E505" font-size="16" font-family="sans-serif" text-anchor="middle" opacity=".5">SAP</text>
+</svg><span>Projeto LINKA</span></div></div>
       <h3 class="article-title">Projeto LINKA: a transformação digital da Coprel com SAP</h3>
       <div class="byline">Gestão Empresarial</div>
       <div class="preview-lead">A Coprel inicia o LINKA, projeto de implementação do ERP SAP S/4HANA, marcando nova fase de operação.</div>
       <span class="read-more">Leia mais</span>
     </div><div class="preview-card" onclick="openArticle('coprel-evento-infra')">
-      <div class="preview-img"><div class="img-placeholder inovacao"><span>Evento de infraestrutura</span></div></div>
+      <div class="preview-img"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="200" y="50" width="400" height="250" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".5"/>
+<rect x="350" y="310" width="100" height="30" rx="4" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".2"><circle cx="250" cy="380" r="10"/><circle cx="310" cy="390" r="10"/><circle cx="370" cy="385" r="10"/><circle cx="430" cy="390" r="10"/><circle cx="490" cy="385" r="10"/><circle cx="550" cy="380" r="10"/></g>
+<rect x="250" y="100" width="300" height="4" rx="2" fill="#C5E505" opacity=".3"/>
+<rect x="280" y="120" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<rect x="300" y="150" width="200" height="100" rx="4" fill="#0a0832" opacity=".5"/>
+</svg><span>Evento de infraestrutura</span></div></div>
       <h3 class="article-title">Coprel apresenta solução inovadora em evento de infraestrutura</h3>
       <div class="byline">Eventos do Setor</div>
       <div class="preview-lead">A Coprel marcou presença em um dos principais eventos de infraestrutura de internet, apresentando solução própria.</div>
@@ -427,7 +620,18 @@ body.dark .related-card h5{color:#ccc}
       <h2>Coprel apresenta nova identidade visual e reforça conexão com o cooperado</h2>
       <div class="lead-subtitle">Nova marca foi revelada em evento com conselheiros e imprensa na sede social em Ibirubá, no dia 24 de novembro</div>
       <div class="byline">Redação Jornal Coprel</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>Nova identidade visual da Coprel</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge1)"/>
+<rect x="80" y="60" width="640" height="330" rx="12" fill="#fff" opacity=".08"/>
+<circle cx="400" cy="160" r="60" fill="#C5E505" opacity=".2"/><circle cx="400" cy="160" r="40" fill="#C5E505" opacity=".3"/>
+<text x="400" y="170" fill="#C5E505" font-size="36" font-family="sans-serif" text-anchor="middle" font-weight="bold">C</text>
+<rect x="200" y="250" width="400" height="4" rx="2" fill="#C5E505" opacity=".5"/>
+<rect x="250" y="270" width="300" height="3" rx="1.5" fill="#fff" opacity=".15"/>
+<rect x="280" y="285" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<circle cx="180" cy="350" r="8" fill="#C5E505" opacity=".3"/><circle cx="400" cy="350" r="8" fill="#C5E505" opacity=".3"/><circle cx="620" cy="350" r="8" fill="#C5E505" opacity=".3"/>
+<rect x="160" y="346" width="480" height="1" fill="#C5E505" opacity=".15"/>
+</svg><span>Nova identidade visual da Coprel</span></div></div>
       <div class="full-body"><p>Com um espírito de evolução permanente, a Coprel reafirmou seu compromisso com a inovação ao apresentar sua nova identidade visual e verbal em um evento marcante na sede social em Ibirubá. A apresentação reuniu mais de 150 casais de conselheiros consultivos de toda a área de atuação da cooperativa, além de representantes da imprensa regional.</p><p>O evento deu sequência ao processo iniciado no dia anterior, quando os 442 colaboradores da cooperativa conheceram em primeira mão a nova marca. A coordenadora de Comunicação e Marketing, Raquel Lazzarotto, apresentou a identidade visual e verbal completa, acompanhada de materiais em áudio, vídeo e peças gráficas.</p><p>A nova marca transmite a personalidade da Coprel: confiável, experiente e determinada, com um tom claro, cordial e engajador. A identidade engloba todo o conjunto de serviços da cooperativa, com suas três submarcas: Coprel Energia, Coprel Telecom e Coprel Soluções.</p><p>O projeto de rebranding foi conduzido com ampla participação interna, envolvendo colaboradores de diferentes áreas que contribuíram com suas percepções sobre a essência da cooperativa. A identidade visual traduz em formas e cores a história de quase seis décadas de serviços essenciais para a comunidade gaúcha.</p><p>"A nova marca reafirma nossa essência cooperativista com um olhar voltado para o futuro. Somos uma cooperativa que gera energia, conecta pessoas e oferece soluções integradas", destacou a coordenadora durante a apresentação.</p><p>Fundada em 1968, a Coprel atende mais de 60 mil associados em mais de 70 municípios do norte e nordeste do Rio Grande do Sul, sendo referência nacional em cooperativismo de infraestrutura. A cooperativa opera em três frentes: distribuição de energia elétrica (Coprel Energia), telecomunicações e internet por fibra óptica (Coprel Telecom), e soluções empresariais (Coprel Soluções).</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -448,7 +652,21 @@ body.dark .related-card h5{color:#ccc}
       <h2>Cooperativas gaúchas realizam leilão conjunto para compra de energia</h2>
       
       <div class="byline">Mercado de Energia</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>Leilão de Energia Cooperativo</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge2" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0d0b3e"/><stop offset="60%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge2)"/>
+<rect x="0" y="350" width="800" height="100" fill="#0a0832"/>
+<path d="M0 360 Q200 340 400 355 Q600 370 800 350 L800 450 L0 450Z" fill="#0d0b3e"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="200" y1="80" x2="200" y2="350"/><line x1="600" y1="80" x2="600" y2="350"/>
+<line x1="180" y1="80" x2="220" y2="80"/><line x1="580" y1="80" x2="620" y2="80"/>
+<line x1="170" y1="120" x2="230" y2="120"/><line x1="570" y1="120" x2="630" y2="120"/>
+<path d="M200 100 Q400 70 600 100" stroke-width="3"/><path d="M200 140 Q400 110 600 140" stroke-width="2"/>
+<path d="M200 180 Q400 150 600 180" stroke-width="1.5"/>
+</g>
+<circle cx="400" cy="85" r="20" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".4"><circle cx="150" cy="400" r="2"/><circle cx="300" cy="390" r="2"/><circle cx="500" cy="395" r="2"/><circle cx="650" cy="405" r="2"/><circle cx="750" cy="398" r="2"/></g>
+</svg><span>Leilão de Energia Cooperativo</span></div></div>
       <div class="full-body"><p>A atuação conjunta das cooperativas gaúchas ganhou uma nova frente no mercado de energia. O Leilão de Compra de Energia Elétrica nº 02/2026 reúne Coprel, Cooperluz, Cermissões, Certhil e Creral como compradoras, buscando contratação de energia para atendimento dos seus mercados entre setembro e dezembro de 2026.</p><p>O edital contempla cinco produtos independentes e estabelece uma estrutura conjunta para a realização da sessão eletrônica, demonstrando a força da intercooperação no setor elétrico gaúcho.</p><p>A iniciativa é um exemplo prático do princípio cooperativista de intercooperação: ao unirem forças no mercado de energia, as cinco cooperativas conseguem melhores condições de negociação e maior segurança no abastecimento de seus mercados.</p><p>Cada cooperativa adquire um produto específico de acordo com sua necessidade, mas o processo é centralizado, o que reduz custos operacionais e aumenta o poder de barganha do grupo. O modelo pode servir de referência para cooperativas de outros estados.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -469,7 +687,13 @@ body.dark .related-card h5{color:#ccc}
       <h2>Coprel prevê mais de R$ 193 milhões em investimentos</h2>
       
       <div class="byline">Desenvolvimento Regional</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>Investimentos da Coprel</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505"><rect x="100" y="280" width="60" height="120" rx="4"/><rect x="200" y="220" width="60" height="180" rx="4"/><rect x="300" y="160" width="60" height="240" rx="4"/><rect x="400" y="120" width="60" height="280" rx="4"/><rect x="500" y="90" width="60" height="310" rx="4"/><rect x="600" y="60" width="60" height="340" rx="4"/></g>
+<polyline points="130,270 230,210 330,150 430,110 530,80 630,50" stroke="#C5E505" stroke-width="3" fill="none" opacity=".7"/>
+<g fill="#C5E505" opacity=".8"><circle cx="130" cy="270" r="5"/><circle cx="230" cy="210" r="5"/><circle cx="330" cy="150" r="5"/><circle cx="430" cy="110" r="5"/><circle cx="530" cy="80" r="5"/><circle cx="630" cy="50" r="5"/></g>
+<text x="400" y="420" fill="#fff" font-size="14" font-family="sans-serif" text-anchor="middle" opacity=".3">R$ 193,5 milhões em investimentos</text>
+</svg><span>Investimentos da Coprel</span></div></div>
       <div class="full-body"><p>Com sede em Ibirubá e atendendo a 72 cidades do Rio Grande do Sul, a Coprel estima investimentos de aproximadamente R$ 193,5 milhões. Os valores são validados pelos conselhos da cooperativa, reforçando o modelo de governança participativa.</p><p>Na Coprel Geração, o destaque é a conclusão das obras da PCH Santo Antônio do Jacuí, que ampliará a capacidade de geração própria da cooperativa. O investimento em infraestrutura de geração é estratégico para garantir a autossuficiência energética da cooperativa.</p><p>Na frente de distribuição, os investimentos contemplam ampliação e manutenção da rede elétrica, instalação de novos transformadores e modernização de subestações. A Coprel Telecom também recebe aportes significativos para expansão da rede de fibra óptica, especialmente em áreas rurais.</p><p>O volume de investimentos reflete a solidez financeira da cooperativa e seu compromisso com o desenvolvimento das comunidades que atende. A decisão de investir é tomada de forma participativa, com aprovação dos cooperados em assembleia.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -487,7 +711,19 @@ body.dark .related-card h5{color:#ccc}
       <h2>Cooperativas expandem geração própria e alcançam 711 MW no Brasil</h2>
       <div class="lead-subtitle">Levantamento aponta mais de mil cooperativas com geração própria de eletricidade em 6.503 empreendimentos</div>
       <div class="byline">Setor Elétrico Cooperativo</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>Geração de energia cooperativa</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gs1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a237e"/><stop offset="100%" stop-color="#0d0b3e"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#gs1)"/>
+<circle cx="650" cy="80" r="50" fill="#C5E505" opacity=".2"/><circle cx="650" cy="80" r="30" fill="#C5E505" opacity=".3"/>
+<g transform="translate(150,150)" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".7">
+<rect x="0" y="0" width="120" height="80" rx="3"/><rect x="130" y="0" width="120" height="80" rx="3"/><rect x="260" y="0" width="120" height="80" rx="3"/>
+<rect x="0" y="90" width="120" height="80" rx="3"/><rect x="130" y="90" width="120" height="80" rx="3"/><rect x="260" y="90" width="120" height="80" rx="3"/>
+<line x1="60" y1="0" x2="60" y2="80"/><line x1="190" y1="0" x2="190" y2="80"/><line x1="320" y1="0" x2="320" y2="80"/>
+<line x1="60" y1="90" x2="60" y2="170"/><line x1="190" y1="90" x2="190" y2="170"/><line x1="320" y1="90" x2="320" y2="170"/>
+</g>
+<g stroke="#C5E505" stroke-width="1" opacity=".3"><line x1="650" y1="80" x2="600" y2="150"/><line x1="650" y1="80" x2="550" y2="200"/><line x1="650" y1="80" x2="500" y2="250"/></g>
+<rect x="0" y="380" width="800" height="70" fill="#0a0832" opacity=".5"/>
+</svg><span>Geração de energia cooperativa</span></div></div>
       <div class="full-body"><p>O cooperativismo brasileiro consolida sua presença no setor elétrico. Um levantamento identificou 1.017 cooperativas com geração própria de eletricidade, 111 a mais que em 2024, distribuídas em 6.503 empreendimentos pelo país. Ao longo de 2026, novos investimentos ampliaram essa infraestrutura.</p><p>As perspectivas de crescimento da geração distribuída aparecem no Plano Decenal de Expansão de Energia 2036, sinalizando o papel cada vez mais relevante das cooperativas na matriz energética nacional.</p><p>Iniciativas de geração a partir de resíduos agroindustriais demonstraram resultados econômicos associados à utilização de fontes renováveis, com benefícios equivalentes a milhões de reais em economia de eletricidade.</p><p>O modelo cooperativista permite que pequenos produtores rurais participem diretamente da cadeia de geração de energia, transformando propriedades em unidades geradoras que contribuem para a sustentabilidade da matriz energética.</p><p>No Rio Grande do Sul, cooperativas como a Coprel lideram esse movimento, combinando geração hídrica com investimentos em energia solar e outras fontes renováveis. A diversificação é estratégica para reduzir a dependência de uma única fonte e garantir segurança energética.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -508,7 +744,18 @@ body.dark .related-card h5{color:#ccc}
       <h2>PCH Santo Antônio do Jacuí: nova usina reforça geração da Coprel</h2>
       
       <div class="byline">Coprel Geração</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>PCH Santo Antônio do Jacuí</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<path d="M0 200 Q200 180 400 200 Q600 220 800 190 L800 450 L0 450Z" fill="#1B1464" opacity=".5"/>
+<path d="M0 250 Q200 230 400 250 Q600 270 800 240 L800 450 L0 450Z" fill="#1B1464" opacity=".8"/>
+<rect x="250" y="120" width="300" height="200" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<rect x="260" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<rect x="360" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<rect x="460" y="130" width="80" height="50" rx="4" fill="#0d0b3e" stroke="#C5E505" stroke-width="1" opacity=".5"/>
+<path d="M300 320 Q350 360 400 320 Q450 280 500 320" stroke="#C5E505" stroke-width="2" fill="none" opacity=".4"/>
+<path d="M280 340 Q350 380 420 340 Q490 300 560 340" stroke="#C5E505" stroke-width="1.5" fill="none" opacity=".3"/>
+<g fill="#C5E505" opacity=".2"><circle cx="150" cy="300" r="30"/><circle cx="650" cy="280" r="25"/></g>
+</svg><span>PCH Santo Antônio do Jacuí</span></div></div>
       <div class="full-body"><p>A Coprel avança na conclusão das obras da PCH Santo Antônio do Jacuí, ampliando o parque de 12 pequenas centrais hidrelétricas. O investimento reforça a estratégia de diversificação da matriz de geração, que combina fontes hídricas com projetos em energias renováveis.</p><p>A cooperativa coloca sua expertise à disposição de empresas e consumidores que, com a abertura do mercado livre, passam a ter o direito de escolher de quem comprar energia.</p><p>A nova PCH representará um incremento significativo na capacidade de geração própria da Coprel, fortalecendo a posição da cooperativa como uma das maiores geradoras entre as cooperativas de eletrificação do país.</p><p>O projeto segue rigorosos padrões ambientais e sociais, incluindo programas de compensação ambiental e monitoramento da fauna e flora na região do empreendimento.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -526,7 +773,18 @@ body.dark .related-card h5{color:#ccc}
       <h2>Transição energética: cooperativas lideram caminho verde</h2>
       
       <div class="byline">Sustentabilidade</div>
-      <div class="article-hero"><div class="img-placeholder energia"><span>Energia renovável no RS</span></div></div>
+      <div class="article-hero"><div class="img-placeholder energia"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gw1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a237e"/><stop offset="70%" stop-color="#1B1464"/><stop offset="100%" stop-color="#0d0b3e"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#gw1)"/>
+<rect x="0" y="380" width="800" height="70" fill="#0a0832" opacity=".6"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="250" y1="100" x2="250" y2="380"/><line x1="550" y1="120" x2="550" y2="380"/>
+<path d="M250 100 L200 40 Q250 60 280 50" stroke-width="2.5"/><path d="M250 100 L310 50 Q260 70 290 80" stroke-width="2.5"/><path d="M250 100 L230 170 Q245 130 220 120" stroke-width="2.5"/>
+<path d="M550 120 L500 60 Q550 80 580 70" stroke-width="2"/><path d="M550 120 L610 70 Q560 90 590 100" stroke-width="2"/><path d="M550 120 L530 190 Q545 150 520 140" stroke-width="2"/>
+</g>
+<circle cx="250" cy="100" r="6" fill="#C5E505" opacity=".5"/><circle cx="550" cy="120" r="5" fill="#C5E505" opacity=".5"/>
+<path d="M0 390 Q100 370 200 385 Q300 400 400 388 Q500 376 600 390 Q700 404 800 392" stroke="#C5E505" stroke-width="1" fill="none" opacity=".2"/>
+</svg><span>Energia renovável no RS</span></div></div>
       <div class="full-body"><p>O diretor Mateus Stefanello reforçou o compromisso da Coprel com a transição energética durante a Jornada Nacional de Inovação da Indústria, promovida por Instituto Agregar, Instituto Aliança Empresarial, Sistema FIERGS e CNI.</p><p>A expansão das energias renováveis, a modernização das redes e o crescimento da demanda tornam o setor elétrico cada vez mais estratégico, e as cooperativas estão na vanguarda dessa transformação.</p><p>"Inovação e energia limpa são os pilares para impulsionar o desenvolvimento regional. As cooperativas estão posicionadas estrategicamente nessa transição", destacou Stefanello durante o evento.</p><p>O Brasil possui uma das matrizes elétricas mais renováveis do mundo, e o cooperativismo tem papel central nesse cenário. A Coprel investiga tecnologias como armazenamento de energia e redes inteligentes para tornar a distribuição ainda mais eficiente.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -544,7 +802,21 @@ body.dark .related-card h5{color:#ccc}
       <h2>Cooperativas de infraestrutura são referência em distribuição de energia</h2>
       
       <div class="byline">Cooperativismo Gaúcho</div>
-      <div class="article-hero"><div class="img-placeholder comunidade"><span>Cooperativas gaúchas</span></div></div>
+      <div class="article-hero"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="ge2" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0d0b3e"/><stop offset="60%" stop-color="#1B1464"/><stop offset="100%" stop-color="#2d2399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#ge2)"/>
+<rect x="0" y="350" width="800" height="100" fill="#0a0832"/>
+<path d="M0 360 Q200 340 400 355 Q600 370 800 350 L800 450 L0 450Z" fill="#0d0b3e"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".6">
+<line x1="200" y1="80" x2="200" y2="350"/><line x1="600" y1="80" x2="600" y2="350"/>
+<line x1="180" y1="80" x2="220" y2="80"/><line x1="580" y1="80" x2="620" y2="80"/>
+<line x1="170" y1="120" x2="230" y2="120"/><line x1="570" y1="120" x2="630" y2="120"/>
+<path d="M200 100 Q400 70 600 100" stroke-width="3"/><path d="M200 140 Q400 110 600 140" stroke-width="2"/>
+<path d="M200 180 Q400 150 600 180" stroke-width="1.5"/>
+</g>
+<circle cx="400" cy="85" r="20" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".4"><circle cx="150" cy="400" r="2"/><circle cx="300" cy="390" r="2"/><circle cx="500" cy="395" r="2"/><circle cx="650" cy="405" r="2"/><circle cx="750" cy="398" r="2"/></g>
+</svg><span>Cooperativas gaúchas</span></div></div>
       <div class="full-body"><p>As cooperativas de distribuição de energia atuam na zona rural de 369 municípios gaúchos, alcançando 75% do estado e beneficiando diretamente mais de 1 milhão de pessoas. Com 72 sedes municipais, essas cooperativas são o alicerce da infraestrutura no interior do Rio Grande do Sul.</p><p>A relevância dos serviços motivou visitas técnicas de coordenadores nacionais, que destacaram a preocupação das cooperativas com os anseios dos cooperados e a qualidade dos serviços prestados nas comunidades rurais.</p><p>O modelo cooperativista de distribuição garante que áreas rurais e de difícil acesso tenham o mesmo nível de atendimento que centros urbanos. A capilaridade das redes de distribuição cooperativas é um diferencial que beneficia toda a cadeia produtiva do agronegócio gaúcho.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -562,7 +834,16 @@ body.dark .related-card h5{color:#ccc}
       <h2>Tapejara recebe 288 quilômetros de fibra óptica com investimento de R$ 4 milhões</h2>
       <div class="lead-subtitle">Programa Conecta Tapejara leva internet de alta velocidade ao meio rural, em parceria entre Coprel Telecom e Prefeitura</div>
       <div class="byline">Expansão Rural</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Fibra óptica no interior de Tapejara</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<g stroke-width="2" fill="none" opacity=".5">
+<path d="M0 225 Q200 100 400 225 Q600 350 800 225" stroke="#00b4d8"/><path d="M0 200 Q200 150 400 200 Q600 250 800 200" stroke="#C5E505"/><path d="M0 250 Q200 300 400 250 Q600 200 800 250" stroke="#00b4d8" opacity=".3"/>
+</g>
+<g fill="#C5E505" opacity=".6"><circle cx="100" cy="215" r="4"/><circle cx="250" cy="175" r="4"/><circle cx="400" cy="225" r="6"/><circle cx="550" cy="275" r="4"/><circle cx="700" cy="235" r="4"/></g>
+<g fill="#00b4d8" opacity=".3"><circle cx="175" cy="190" r="3"/><circle cx="325" cy="200" r="3"/><circle cx="475" cy="245" r="3"/><circle cx="625" cy="255" r="3"/></g>
+<rect x="350" y="175" width="100" height="100" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".6"/>
+<text x="400" y="232" fill="#C5E505" font-size="28" font-family="sans-serif" text-anchor="middle" opacity=".6">⚡</text>
+</svg><span>Fibra óptica no interior de Tapejara</span></div></div>
       <div class="full-body"><p>Em parceria com a Prefeitura de Tapejara, a Coprel Telecom oficializou a chegada da internet de fibra óptica de alta velocidade ao meio rural do município. O programa Conecta Tapejara contou com investimento conjunto de R$ 4 milhões, sendo R$ 2 milhões do município e R$ 2 milhões da cooperativa.</p><p>A Coprel Telecom é a operadora com melhor velocidade média em Tapejara, atingindo 187,37 Mbps segundo rankings independentes. A expansão rural é um dos pilares da atuação da cooperativa, que aproveita a sinergia com a rede de distribuição de energia para levar conectividade a regiões de difícil acesso.</p><p>O programa Conecta Tapejara é modelo de parceria público-privada no setor de telecomunicações. A combinação de investimento municipal com a expertise técnica da Coprel Telecom permitiu uma implantação rápida e eficiente.</p><p>A conectividade no campo transforma a realidade dos produtores rurais: acesso a previsão do tempo em tempo real, monitoramento remoto de equipamentos, telemedicina e ensino a distância são algumas das possibilidades abertas pela fibra óptica.</p><p>A rede implantada é 100% fibra óptica, garantindo estabilidade e velocidade mesmo em horários de pico. Os moradores rurais agora contam com os mesmos planos e velocidades disponíveis na área urbana.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -583,7 +864,15 @@ body.dark .related-card h5{color:#ccc}
       <h2>Parceria estratégica com Algar Telecom amplia capacidade de rede</h2>
       
       <div class="byline">Infraestrutura</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Parceria Algar e Coprel</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g stroke="#00b4d8" stroke-width="1.5" fill="none" opacity=".3">
+<circle cx="250" cy="200" r="80"/><circle cx="550" cy="200" r="80"/><circle cx="400" cy="200" r="60" stroke="#C5E505"/>
+</g>
+<line x1="250" y1="200" x2="550" y2="200" stroke="#C5E505" stroke-width="2" opacity=".4" stroke-dasharray="8 4"/>
+<circle cx="250" cy="200" r="12" fill="#00b4d8" opacity=".6"/><circle cx="550" cy="200" r="12" fill="#00b4d8" opacity=".6"/><circle cx="400" cy="200" r="8" fill="#C5E505" opacity=".6"/>
+<g fill="#fff" opacity=".1"><rect x="150" y="320" width="200" height="60" rx="6"/><rect x="450" y="320" width="200" height="60" rx="6"/></g>
+</svg><span>Parceria Algar e Coprel</span></div></div>
       <div class="full-body"><p>As operadoras regionais Algar Telecom e Coprel Telecom firmaram parceria para aumentar a capacidade de rede de fibra óptica na região Sul. A Algar fornecerá transporte de dados através de tecnologia DWDM, que otimiza o uso da fibra óptica.</p><p>Enquanto a Coprel Telecom atua nas regiões norte e nordeste do RS, a Algar está presente em mais de 350 cidades em 16 estados, criando uma rede complementar de grande alcance.</p><p>A tecnologia DWDM (Dense Wavelength Division Multiplexing) permite multiplicar a capacidade de transmissão de uma única fibra óptica, utilizando diferentes comprimentos de onda de luz para transmitir dados simultaneamente.</p><p>A parceria garante à Coprel Telecom maior redundância e capacidade de backbone, essenciais para suportar o crescimento acelerado da demanda por dados. Com a expansão da base de assinantes e a adoção de serviços como streaming e teletrabalho, a infraestrutura de backbone precisa acompanhar a evolução.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -601,7 +890,12 @@ body.dark .related-card h5{color:#ccc}
       <h2>BNDES aprova R$ 32 milhões do Fust para Coprel Telecom</h2>
       
       <div class="byline">Inclusão Digital</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Inclusão digital no RS</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505"><rect x="50" y="350" width="120" height="80" rx="4"/><rect x="200" y="320" width="120" height="110" rx="4"/><rect x="350" y="290" width="120" height="140" rx="4"/><rect x="500" y="260" width="120" height="170" rx="4"/><rect x="650" y="230" width="120" height="200" rx="4"/></g>
+<g fill="none" stroke="#00b4d8" stroke-width="1" opacity=".4"><rect x="300" y="80" width="200" height="130" rx="8"/><line x1="320" y1="120" x2="480" y2="120"/><line x1="320" y1="145" x2="460" y2="145"/><line x1="320" y1="170" x2="440" y2="170"/></g>
+<circle cx="400" cy="300" r="30" fill="#C5E505" opacity=".15"/><text x="400" y="308" fill="#C5E505" font-size="20" font-family="sans-serif" text-anchor="middle" opacity=".5">WiFi</text>
+</svg><span>Inclusão digital no RS</span></div></div>
       <div class="full-body"><p>O BNDES aprovou financiamento de R$ 32 milhões para a Coprel Telecom levar banda larga a áreas rurais no Rio Grande do Sul. O projeto prevê a construção de 410 km de rede de fibra óptica para escolas e 82 km de rede de alta capacidade.</p><p>O investimento promoverá a expansão dos serviços de internet de alta velocidade para produtores rurais e levará conectividade para mais de 4.700 alunos em escolas rurais.</p><p>O Fust (Fundo de Universalização dos Serviços de Telecomunicações) é o principal instrumento de política pública para levar telecomunicações a áreas não atendidas pelo mercado. A aprovação do projeto da Coprel Telecom demonstra o reconhecimento da capacidade técnica e financeira da cooperativa.</p><p>As escolas beneficiadas terão acesso a internet de alta velocidade, permitindo o uso de plataformas educacionais digitais, videoconferências e conteúdos multimídia em sala de aula.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -619,7 +913,16 @@ body.dark .related-card h5{color:#ccc}
       <h2>Universalização da fibra em Não-Me-Toque</h2>
       
       <div class="byline">Inclusão Digital</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Fibra óptica em Não-Me-Toque</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<g stroke-width="2" fill="none" opacity=".5">
+<path d="M0 225 Q200 100 400 225 Q600 350 800 225" stroke="#00b4d8"/><path d="M0 200 Q200 150 400 200 Q600 250 800 200" stroke="#C5E505"/><path d="M0 250 Q200 300 400 250 Q600 200 800 250" stroke="#00b4d8" opacity=".3"/>
+</g>
+<g fill="#C5E505" opacity=".6"><circle cx="100" cy="215" r="4"/><circle cx="250" cy="175" r="4"/><circle cx="400" cy="225" r="6"/><circle cx="550" cy="275" r="4"/><circle cx="700" cy="235" r="4"/></g>
+<g fill="#00b4d8" opacity=".3"><circle cx="175" cy="190" r="3"/><circle cx="325" cy="200" r="3"/><circle cx="475" cy="245" r="3"/><circle cx="625" cy="255" r="3"/></g>
+<rect x="350" y="175" width="100" height="100" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".6"/>
+<text x="400" y="232" fill="#C5E505" font-size="28" font-family="sans-serif" text-anchor="middle" opacity=".6">⚡</text>
+</svg><span>Fibra óptica em Não-Me-Toque</span></div></div>
       <div class="full-body"><p>A Coprel Telecom avança na universalização da internet de fibra óptica em Não-Me-Toque, levando conectividade de alta velocidade a toda a área urbana e rural do município.</p><p>O projeto de universalização significa que cada endereço do município terá acesso à rede de fibra óptica, eliminando as áreas sem cobertura. A Coprel Telecom utiliza a mesma infraestrutura de postes da rede de energia para agilizar a implantação.</p><p>Não-Me-Toque se torna um dos primeiros municípios da região com 100% de cobertura por fibra óptica, posicionando a cidade como referência em conectividade no interior gaúcho.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -637,7 +940,14 @@ body.dark .related-card h5{color:#ccc}
       <h2>Watch TV: TV por assinatura via fibra</h2>
       
       <div class="byline">Novos Serviços</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Watch TV Coprel Telecom</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="150" y="60" width="500" height="300" rx="12" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<rect x="170" y="80" width="460" height="260" rx="6" fill="#0a0832"/>
+<polygon points="350,160 350,260 440,210" fill="#C5E505" opacity=".4"/>
+<rect x="300" y="370" width="200" height="8" rx="4" fill="#C5E505" opacity=".2"/>
+<g fill="#C5E505" opacity=".3"><circle cx="250" cy="400" r="4"/><circle cx="400" cy="400" r="4"/><circle cx="550" cy="400" r="4"/></g>
+</svg><span>Watch TV Coprel Telecom</span></div></div>
       <div class="full-body"><p>A Coprel Telecom amplia seu portfólio com a Watch TV, serviço de TV por assinatura transmitido pela mesma rede de fibra óptica que entrega internet de alta velocidade. O serviço oferece canais ao vivo e conteúdo sob demanda.</p><p>Com a Watch TV, a Coprel Telecom passa a oferecer um pacote completo de serviços de conectividade: internet por fibra, telefonia e TV por assinatura. A integração dos serviços em uma única fatura simplifica a vida do assinante.</p><p>O serviço é compatível com smart TVs e pode ser acessado por aplicativo em smartphones e tablets, permitindo que o assinante assista ao conteúdo em qualquer lugar.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -655,7 +965,18 @@ body.dark .related-card h5{color:#ccc}
       <h2>Conexão do Bem chega à 8ª edição e mobiliza entidades da região</h2>
       <div class="lead-subtitle">Campanha solidária da Coprel Telecom beneficia entidades assistenciais nas comunidades atendidas</div>
       <div class="byline">Responsabilidade Social</div>
-      <div class="article-hero"><div class="img-placeholder comunidade"><span>Conexão do Bem - 8ª edição</span></div></div>
+      <div class="article-hero"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g opacity=".15" fill="#C5E505">
+<circle cx="300" cy="200" r="60"/><circle cx="500" cy="200" r="60"/><circle cx="400" cy="150" r="50"/>
+</g>
+<g fill="none" stroke="#C5E505" stroke-width="2" opacity=".4">
+<path d="M350 180 Q400 120 450 180 Q500 240 400 300 Q300 240 350 180"/>
+</g>
+<g fill="#C5E505" opacity=".2"><circle cx="150" cy="350" r="20"/><circle cx="250" cy="370" r="15"/><circle cx="550" cy="370" r="15"/><circle cx="650" cy="350" r="20"/></g>
+<line x1="150" y1="350" x2="250" y2="370" stroke="#C5E505" stroke-width="1" opacity=".2"/>
+<line x1="550" y1="370" x2="650" y2="350" stroke="#C5E505" stroke-width="1" opacity=".2"/>
+</svg><span>Conexão do Bem - 8ª edição</span></div></div>
       <div class="full-body"><p>A campanha Conexão do Bem da Coprel Telecom chega à sua 8ª edição, consolidando-se como uma das principais ações solidárias da cooperativa. A iniciativa beneficia entidades assistenciais nas comunidades atendidas pela Coprel, mobilizando cooperados e colaboradores em torno de causas sociais.</p><p>Desde sua primeira edição em 2020, a campanha já apoiou dezenas de entidades na região norte e nordeste do Rio Grande do Sul, reforçando o princípio cooperativista de interesse pela comunidade.</p><p>O funcionamento é simples: a Coprel Telecom destina recursos para entidades assistenciais cadastradas na campanha, que podem utilizá-los em suas ações sociais. A seleção das entidades é feita com critérios transparentes, priorizando organizações com impacto direto na comunidade.</p><p>A campanha também tem um componente de engajamento: cooperados e colaboradores participam ativamente na indicação de entidades e na divulgação da iniciativa, fortalecendo o vínculo entre a cooperativa e as comunidades que atende.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -673,7 +994,16 @@ body.dark .related-card h5{color:#ccc}
       <h2>Governança participativa: o diferencial cooperativo</h2>
       
       <div class="byline">Cooperativismo</div>
-      <div class="article-hero"><div class="img-placeholder comunidade"><span>Assembleia de cooperados</span></div></div>
+      <div class="article-hero"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<ellipse cx="400" cy="250" rx="250" ry="80" fill="#0d0b3e" stroke="#C5E505" stroke-width="1.5" opacity=".4"/>
+<g fill="#C5E505" opacity=".3">
+<circle cx="200" cy="230" r="12"/><circle cx="280" cy="195" r="12"/><circle cx="380" cy="185" r="12"/><circle cx="480" cy="195" r="12"/><circle cx="560" cy="230" r="12"/>
+<circle cx="230" cy="290" r="12"/><circle cx="350" cy="310" r="12"/><circle cx="470" cy="310" r="12"/><circle cx="570" cy="280" r="12"/>
+</g>
+<rect x="340" y="100" width="120" height="60" rx="6" fill="#0d0b3e" stroke="#C5E505" stroke-width="1.5" opacity=".5"/>
+<text x="400" y="137" fill="#C5E505" font-size="14" font-family="sans-serif" text-anchor="middle" opacity=".5">COPREL</text>
+</svg><span>Assembleia de cooperados</span></div></div>
       <div class="full-body"><p>O modelo de governança da Coprel se destaca pela participação ativa dos cooperados nas decisões estratégicas. Mais de 150 casais de conselheiros consultivos, eleitos em seus municípios, se reúnem anualmente em Ibirubá.</p><p>A governança cooperativa funciona de forma democrática: cada cooperado tem direito a um voto, independentemente do volume de consumo ou do tamanho de sua propriedade. Esse princípio garante que as decisões reflitam o interesse coletivo.</p><p>Os conselheiros consultivos atuam como ponte entre a cooperativa e as comunidades locais, levando demandas e sugestões que ajudam a direcionar os investimentos e prioridades da Coprel.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -691,7 +1021,14 @@ body.dark .related-card h5{color:#ccc}
       <h2>Flash Black: promoção especial da Coprel Telecom</h2>
       
       <div class="byline">Promoções</div>
-      <div class="article-hero"><div class="img-placeholder telecom"><span>Flash Black Coprel Telecom</span></div></div>
+      <div class="article-hero"><div class="img-placeholder telecom"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0a0832"/>
+<rect x="150" y="80" width="500" height="290" rx="16" fill="#1B1464" stroke="#C5E505" stroke-width="2" opacity=".6"/>
+<text x="400" y="180" fill="#C5E505" font-size="48" font-family="sans-serif" text-anchor="middle" font-weight="bold" opacity=".5">%</text>
+<rect x="250" y="220" width="300" height="4" rx="2" fill="#C5E505" opacity=".3"/>
+<rect x="280" y="240" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<g fill="#C5E505" opacity=".2"><circle cx="200" cy="120" r="8"/><circle cx="600" cy="120" r="8"/><circle cx="200" cy="330" r="8"/><circle cx="600" cy="330" r="8"/></g>
+</svg><span>Flash Black Coprel Telecom</span></div></div>
       <div class="full-body"><p>A Coprel Telecom encerrou com sucesso a campanha Flash Black, promoção especial que ofereceu condições diferenciadas para clientes, com sorteios semanais e benefícios exclusivos.</p><p>A campanha contou com sorteios semanais que premiaram clientes com descontos e brindes, além de condições especiais para novos assinantes e upgrades de plano.</p><p>O formato de promoção semanal manteve o engajamento dos participantes ao longo de todo o período da campanha, gerando um crescimento expressivo na base de assinantes.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -709,7 +1046,15 @@ body.dark .related-card h5{color:#ccc}
       <h2>Virada Prime: conexão que reúne a família</h2>
       
       <div class="byline">Fim de Ano</div>
-      <div class="article-hero"><div class="img-placeholder comunidade"><span>Virada Prime Coprel</span></div></div>
+      <div class="article-hero"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g fill="#C5E505" opacity=".15"><circle cx="200" cy="100" r="40"/><circle cx="600" cy="80" r="30"/><circle cx="400" cy="60" r="25"/></g>
+<g stroke="#C5E505" stroke-width="1.5" opacity=".3" fill="none">
+<path d="M300 350 Q350 200 400 350"/><path d="M400 350 Q450 200 500 350"/><path d="M200 350 Q250 250 300 350"/><path d="M500 350 Q550 250 600 350"/>
+</g>
+<g fill="#C5E505" opacity=".5"><circle cx="300" cy="350" r="3"/><circle cx="400" cy="350" r="3"/><circle cx="500" cy="350" r="3"/><circle cx="200" cy="350" r="3"/><circle cx="600" cy="350" r="3"/></g>
+<text x="400" y="250" fill="#C5E505" font-size="24" font-family="sans-serif" text-anchor="middle" opacity=".3">★</text>
+</svg><span>Virada Prime Coprel</span></div></div>
       <div class="full-body"><p>A Coprel Telecom apresentou a Virada Prime, campanha de fim de ano que reforça a importância da conexão para reunir quem você ama, com ofertas especiais em planos de internet.</p><p>A campanha é emocional e prática ao mesmo tempo: enquanto a mensagem central fala sobre estar conectado com as pessoas que importam, as ofertas concretas incluem upgrades de velocidade e condições especiais para combos de serviços.</p><p>A Virada Prime se alinha com a temporada de festas, quando a demanda por dados e velocidade aumenta significativamente com chamadas de vídeo, streaming e compartilhamento de fotos e vídeos em família.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -727,7 +1072,16 @@ body.dark .related-card h5{color:#ccc}
       <h2>Intercooperação com Cerfox fortalece serviços no interior</h2>
       
       <div class="byline">Parcerias</div>
-      <div class="article-hero"><div class="img-placeholder comunidade"><span>Intercooperação Coprel e Cerfox</span></div></div>
+      <div class="article-hero"><div class="img-placeholder comunidade"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g stroke="#C5E505" stroke-width="2" fill="none" opacity=".4">
+<path d="M250 250 Q325 180 400 250 Q475 320 550 250"/>
+<circle cx="250" cy="250" r="40"/><circle cx="550" cy="250" r="40"/>
+</g>
+<circle cx="250" cy="250" r="15" fill="#C5E505" opacity=".2"/><circle cx="550" cy="250" r="15" fill="#C5E505" opacity=".2"/>
+<line x1="250" y1="250" x2="550" y2="250" stroke="#C5E505" stroke-width="1.5" stroke-dasharray="6 4" opacity=".3"/>
+<g fill="#C5E505" opacity=".1"><rect x="150" y="100" width="200" height="80" rx="8"/><rect x="450" y="100" width="200" height="80" rx="8"/></g>
+</svg><span>Intercooperação Coprel e Cerfox</span></div></div>
       <div class="full-body"><p>A Coprel firmou acordo de intercooperação com a Cerfox, ampliando o alcance dos serviços de telecomunicações em comunidades rurais. A parceria exemplifica como o sistema cooperativo pode unir forças para beneficiar seus associados.</p><p>A intercooperação permite que áreas atendidas pela Cerfox tenham acesso aos serviços de telecomunicações da Coprel Telecom, e vice-versa, criando uma rede mais ampla e eficiente no interior do Rio Grande do Sul.</p><p>O sexto princípio cooperativista, a intercooperação, é levado à prática nessa parceria: duas cooperativas unindo esforços para oferecer melhores serviços aos seus cooperados.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -745,7 +1099,13 @@ body.dark .related-card h5{color:#ccc}
       <h2>Coprel integra dados com Power BI e Fabric da Microsoft</h2>
       <div class="lead-subtitle">Projeto realizado pela White Cube transforma cultura de dados da cooperativa, com acesso para mais de 180 colaboradores</div>
       <div class="byline">Transformação Digital</div>
-      <div class="article-hero"><div class="img-placeholder inovacao"><span>Power BI na Coprel</span></div></div>
+      <div class="article-hero"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="80" y="40" width="640" height="370" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1" opacity=".4"/>
+<g fill="#C5E505" opacity=".15"><rect x="110" y="70" width="180" height="100" rx="4"/><rect x="310" y="70" width="180" height="100" rx="4"/><rect x="510" y="70" width="180" height="100" rx="4"/></g>
+<g fill="#C5E505" opacity=".2"><rect x="110" y="190" width="580" height="4" rx="2"/><rect x="110" y="210" width="420" height="4" rx="2"/><rect x="110" y="230" width="500" height="4" rx="2"/></g>
+<g fill="#00b4d8" opacity=".2"><rect x="110" y="270" width="60" height="110" rx="3"/><rect x="190" y="300" width="60" height="80" rx="3"/><rect x="270" y="260" width="60" height="120" rx="3"/><rect x="350" y="290" width="60" height="90" rx="3"/><rect x="430" y="250" width="60" height="130" rx="3"/><rect x="510" y="310" width="60" height="70" rx="3"/></g>
+</svg><span>Power BI na Coprel</span></div></div>
       <div class="full-body"><p>A Coprel adotou as soluções Power BI e Fabric da Microsoft, em projeto realizado pela White Cube. A implementação transformou a forma como a cooperativa analisa seus dados operacionais.</p><p>"O cenário anterior limitava a precisão das análises ao exigir bastante tempo para geração de relatórios", explica Giani Carine, coordenadora de Processos e Sistemas da Coprel. Agora, o Power BI é utilizado em todas as áreas e pode ser acessado por mais de 180 colaboradores.</p><p>A cooperativa obtém insights a partir de dados estruturados como faturamento, consumo de energia, informações cadastrais, vendas e tempo de chamadas. Treinamentos do Power BI foram promovidos para fortalecer a cultura de dados.</p><p>A implementação do Microsoft Fabric como plataforma unificada de dados permite integrar diferentes fontes de informação em um único ambiente, facilitando análises cruzadas e a construção de dashboards mais completos.</p><p>O investimento em cultura de dados vai além da tecnologia: a Coprel promoveu capacitações para que colaboradores de todas as áreas possam criar seus próprios relatórios, democratizando o acesso à informação dentro da cooperativa.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -763,7 +1123,18 @@ body.dark .related-card h5{color:#ccc}
       <h2>Projeto LINKA: a transformação digital da Coprel com SAP</h2>
       
       <div class="byline">Gestão Empresarial</div>
-      <div class="article-hero"><div class="img-placeholder inovacao"><span>Projeto LINKA</span></div></div>
+      <div class="article-hero"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<g fill="none" stroke="#C5E505" stroke-width="1.5" opacity=".3">
+<rect x="300" y="150" width="200" height="150" rx="8"/>
+<rect x="80" y="80" width="140" height="90" rx="6"/><rect x="580" y="80" width="140" height="90" rx="6"/>
+<rect x="80" y="280" width="140" height="90" rx="6"/><rect x="580" y="280" width="140" height="90" rx="6"/>
+<line x1="220" y1="125" x2="300" y2="200"/><line x1="580" y1="125" x2="500" y2="200"/>
+<line x1="220" y1="325" x2="300" y2="250"/><line x1="580" y1="325" x2="500" y2="250"/>
+</g>
+<circle cx="400" cy="225" r="20" fill="#C5E505" opacity=".2"/>
+<text x="400" y="232" fill="#C5E505" font-size="16" font-family="sans-serif" text-anchor="middle" opacity=".5">SAP</text>
+</svg><span>Projeto LINKA</span></div></div>
       <div class="full-body"><p>A Coprel inicia oficialmente o LINKA, projeto de implementação do ERP SAP S/4HANA. O movimento estratégico marca uma nova fase de operação, buscando maior integração entre áreas e modernização de processos.</p><p>A iniciativa se soma a um cenário em que diversas cooperativas gaúchas estão modernizando seus sistemas de gestão.</p><p>O SAP S/4HANA é considerado o estado da arte em sistemas integrados de gestão empresarial, e sua implementação na Coprel é um dos maiores projetos de tecnologia da história da cooperativa.</p><p>O nome LINKA simboliza a conexão entre áreas, processos e pessoas que o novo sistema proporcionará. A implementação inclui pesquisas de percepção entre os colaboradores para garantir que a gestão da mudança seja efetiva.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -781,7 +1152,15 @@ body.dark .related-card h5{color:#ccc}
       <h2>Coprel apresenta solução inovadora em evento de infraestrutura</h2>
       
       <div class="byline">Eventos do Setor</div>
-      <div class="article-hero"><div class="img-placeholder inovacao"><span>Evento de infraestrutura</span></div></div>
+      <div class="article-hero"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#0d0b3e"/>
+<rect x="200" y="50" width="400" height="250" rx="8" fill="#1B1464" stroke="#C5E505" stroke-width="1.5" opacity=".5"/>
+<rect x="350" y="310" width="100" height="30" rx="4" fill="#C5E505" opacity=".15"/>
+<g fill="#C5E505" opacity=".2"><circle cx="250" cy="380" r="10"/><circle cx="310" cy="390" r="10"/><circle cx="370" cy="385" r="10"/><circle cx="430" cy="390" r="10"/><circle cx="490" cy="385" r="10"/><circle cx="550" cy="380" r="10"/></g>
+<rect x="250" y="100" width="300" height="4" rx="2" fill="#C5E505" opacity=".3"/>
+<rect x="280" y="120" width="240" height="3" rx="1.5" fill="#fff" opacity=".1"/>
+<rect x="300" y="150" width="200" height="100" rx="4" fill="#0a0832" opacity=".5"/>
+</svg><span>Evento de infraestrutura</span></div></div>
       <div class="full-body"><p>A Coprel marcou presença em um dos principais eventos brasileiros de infraestrutura de internet, apresentando uma solução inovadora desenvolvida pela cooperativa. A participação reforça o posicionamento como referência em tecnologia.</p><p>A solução apresentada envolve a aplicação de tecnologias de automação e monitoramento remoto que melhoram a eficiência operacional da rede de distribuição de energia, integrando dados de consumo com informações da rede de telecomunicações.</p><p>A participação em eventos do setor permite à Coprel compartilhar conhecimento com outros provedores e cooperativas, além de identificar tendências e novas tecnologias que podem ser aplicadas em benefício dos cooperados.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
@@ -799,7 +1178,13 @@ body.dark .related-card h5{color:#ccc}
       <h2>Proteja seu celular: dicas de segurança digital</h2>
       
       <div class="byline">Tecnologia e Segurança</div>
-      <div class="article-hero"><div class="img-placeholder inovacao"><span>Segurança digital</span></div></div>
+      <div class="article-hero"><div class="img-placeholder inovacao"><svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#1B1464"/>
+<rect x="310" y="180" width="180" height="150" rx="10" fill="#0d0b3e" stroke="#C5E505" stroke-width="2" opacity=".5"/>
+<path d="M340 180 L340 140 Q340 90 400 90 Q460 90 460 140 L460 180" fill="none" stroke="#C5E505" stroke-width="3" opacity=".4"/>
+<circle cx="400" cy="255" r="15" fill="#C5E505" opacity=".3"/><rect x="396" y="265" width="8" height="25" rx="4" fill="#C5E505" opacity=".3"/>
+<g stroke="#C5E505" stroke-width="1" opacity=".15" fill="none"><circle cx="400" cy="225" r="100"/><circle cx="400" cy="225" r="150"/><circle cx="400" cy="225" r="200"/></g>
+</svg><span>Segurança digital</span></div></div>
       <div class="full-body"><p>A segurança digital é fundamental em um mundo cada vez mais conectado. Confira dicas essenciais para proteger seu celular e seus dados pessoais:</p><p>Mantenha o sistema operacional sempre atualizado. As atualizações corrigem falhas de segurança que podem ser exploradas por criminosos.</p><p>Use senha forte e biometria para desbloquear o aparelho. Evite senhas óbvias como datas de aniversário ou sequências numéricas.</p><p>Ative a verificação em duas etapas em todos os aplicativos que oferecem essa opção, especialmente WhatsApp, e-mail e redes sociais.</p><p>Não clique em links recebidos de desconhecidos por SMS, WhatsApp ou e-mail. Golpes de phishing são a principal porta de entrada para fraudes digitais.</p><p>Anote o número IMEI do seu aparelho (digite *#06# para consultar). Em caso de perda ou roubo, esse número permite o bloqueio do equipamento junto à operadora.</p></div>
       <div class="related-articles">
               <h4>Leia também</h4>
