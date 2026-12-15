@@ -154,7 +154,9 @@ button{font:inherit;cursor:pointer}
 .cw-c input:focus{outline:none}
 .cw-c.hl{background:#eef7c2}
 .cw-c.cur{background:var(--lime)}
-.cw-c.bad{background:#ffd5d5}
+.cw-c.bad{background:#ffd9d9}
+.cw-c.bad input{color:#b3261e}
+.cw-c.cur.bad{background:#ffc4c4}
 .cw-c.ok input{color:#127a3e}
 .cw-n{position:absolute;top:1px;left:2px;font:700 calc(var(--cs)*.27)/1 Sora,sans-serif;color:var(--navy);pointer-events:none;z-index:1}
 .cw-act{width:100%;margin-top:10px;background:var(--navy);color:#fff;padding:7px 10px;font:600 10px/1.4 Mulish,sans-serif;min-height:30px}
@@ -184,7 +186,18 @@ body.v{background:#1c1d2c;overflow:hidden}
 .vb:hover{color:#fff;background:rgba(255,255,255,.07)}
 .vb svg{width:18px;height:18px;flex:none}
 .vb.on{color:var(--lime)}
-.stage{position:fixed;top:50px;bottom:0;left:0;right:0;display:flex;overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 45%,#34365a 0%,#1c1d2c 70%)}
+.vsec{position:fixed;top:50px;left:0;right:0;height:42px;background:#221d5e;display:flex;align-items:center;gap:4px;padding:0 12px;overflow-x:auto;overflow-y:hidden;z-index:19;scrollbar-width:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.vsec::-webkit-scrollbar{display:none}
+.vsec button{flex:none;border:0;background:transparent;color:#d9d8ee;font:600 12.5px Sora,sans-serif;padding:7px 12px;border-radius:18px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.vsec button:hover{background:rgba(255,255,255,.08);color:#fff}
+.vsec button.on{background:var(--lime);color:var(--navy)}
+.vsec button small{font-size:10.5px;opacity:.7}
+.vpop{position:fixed;z-index:30;background:#fff;color:var(--ink);min-width:260px;max-width:min(380px,92vw);box-shadow:0 14px 40px rgba(0,0,0,.35);padding:6px 0;border-top:3px solid var(--lime)}
+.vpop button{display:flex;justify-content:space-between;gap:14px;width:100%;border:0;background:none;text-align:left;padding:9px 14px;font:600 13px/1.35 Mulish,sans-serif;color:var(--ink)}
+.vpop button:hover,.vpop button:focus-visible{background:#f1f2f7}
+.vpop button b{font:700 12px Sora,sans-serif;color:var(--navy);white-space:nowrap}
+.vpop h6{margin:4px 14px 4px;font:700 11px Sora,sans-serif;color:#6b6a85}
+.stage{position:fixed;top:92px;bottom:0;left:0;right:0;display:flex;overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 45%,#34365a 0%,#1c1d2c 70%)}
 .stage{touch-action:manipulation}
 .stage.zoom{overflow:auto;cursor:grab}
 .stage.zoom.drag{cursor:grabbing}
@@ -886,7 +899,8 @@ function mountCrossword(el,d,o){
         if(a==='rev'){inp.value=ans;x.classList.add('ok')}
         else if(a==='lim'){inp.value=''}
         else{if(inp.value){fill++;if(norm(inp.value)===ans){ok++;x.classList.add('ok')}else x.classList.add('bad')}}});
-      msg.textContent=a==='ver'?(ok===tot?'Parabéns, você completou a cruzada!':`${ok} de ${tot} letras certas${fill<tot?` (${tot-fill} em branco)`:''}.`):'';
+      msg.textContent=a==='ver'?(ok===tot?'Parabéns, você completou a cruzada!':`${ok} de ${tot} letras certas${fill<tot?` (${tot-fill} em branco)`:''}. As erradas foram apagadas.`):'';
+      if(a==='ver')setTimeout(()=>$$('.cw-c.bad',el).forEach(x=>{x.querySelector('input').value='';x.classList.remove('bad')}),900);
     }
   });
   el.addEventListener('keydown',e=>{
@@ -899,9 +913,25 @@ function mountCrossword(el,d,o){
   });
   el.addEventListener('input',e=>{
     if(!e.target.matches('.cw-c input'))return;
-    const v=norm(e.target.value).slice(-1);e.target.value=v;e.target.parentNode.classList.remove('bad','ok');
-    if(v){const [r,c]=e.target.parentNode.dataset.k.split(',').map(Number);const dr=dir==='V'?1:0,dc=dir==='H'?1:0;if(cell(r+dr,c+dc))go(r+dr,c+dc)}
+    const v=norm(e.target.value).slice(-1),cl=e.target.parentNode;e.target.value=v;cl.classList.remove('bad','ok');
+    if(v&&v!==cw.cells[cl.dataset.k])cl.classList.add('bad');
+    if(v){const [r,c]=cl.dataset.k.split(',').map(Number);const dr=dir==='V'?1:0,dc=dir==='H'?1:0;
+      if(!checkWord(r,c)&&cell(r+dr,c+dc))go(r+dr,c+dc)}
   });
+  /* quando a palavra fica completa: certas ficam verdes, erradas piscam em vermelho e são apagadas */
+  function wordCells(w){const dr=w.dir==='V'?1:0,dc=w.dir==='H'?1:0,out=[];for(let k=0;k<w.p.length;k++)out.push(cell(w.r+dr*k,w.c+dc*k));return out}
+  function checkWord(r,c){
+    const ws=wordsAt(r,c);const w=ws.find(x=>x.dir===dir)||ws[0];if(!w)return false;
+    const cs=wordCells(w);if(cs.some(x=>!x.querySelector('input').value))return false;
+    const bad=cs.filter(x=>x.querySelector('input').value!==cw.cells[x.dataset.k]);
+    const msg=el.querySelector('.cw-msg');
+    if(!bad.length){cs.forEach(x=>x.classList.add('ok'));msg.textContent=allDone()?'Parabéns, você completou a cruzada!':'Palavra certa!';return false}
+    bad.forEach(x=>x.classList.add('bad'));
+    msg.textContent=bad.length===cs.length?'Palavra errada: as letras foram apagadas, tente de novo.':'As letras em vermelho estavam erradas e foram apagadas.';
+    setTimeout(()=>{bad.forEach(x=>{const i=x.querySelector('input');if(i.value!==cw.cells[x.dataset.k]){i.value='';x.classList.remove('bad')}});const f=bad[0];const [rr,cc]=f.dataset.k.split(',').map(Number);go(rr,cc)},850);
+    return true;
+  }
+  function allDone(){return $$('.cw-c.on',el).every(x=>x.querySelector('input').value===cw.cells[x.dataset.k])}
   el.addEventListener('focusin',e=>{if(e.target.matches('.cw-c input')){cur=e.target.parentNode.dataset.k.split(',').map(Number);hl()}});
 }
 
@@ -975,6 +1005,7 @@ function startViewer(){
     <button class="vb" id="vFs" title="Tela cheia">${I.full}<span class="lb">Tela cheia</span></button>
     <a class="vb" href="#painel" title="Painel de edição">${I.edit}<span class="lb">Painel</span></a>
   </header>
+  <nav class="vsec" id="vSec" aria-label="Seções do jornal"></nav>
   <main class="stage" id="stage"></main>
   <button class="varrow l" id="vPrev" aria-label="Página anterior">${I.prev}</button>
   <button class="varrow r" id="vNext" aria-label="Próxima página">${I.next}</button>
@@ -1003,7 +1034,44 @@ function startViewer(){
   $('#vRead').onclick=openReader;
   bindStage();
   $('#stage').innerHTML='<div class="vempty">Montando o jornal…</div>';
-  fontsReady().then(()=>{V.L=layoutEdition(ed);build(hp.page)});
+  fontsReady().then(()=>{V.L=layoutEdition(ed);buildSections();build(hp.page)});
+}
+/* Cabeçalho de seções: pula direto para um tema sem folhear */
+function buildSections(){
+  const ed=V.ed,L=V.L,T=L.pages.length,groups=[],by={};
+  const add=(nome,it,p)=>{if(!p)return;if(!by[nome]){by[nome]={nome,itens:[]};groups.push(by[nome])}by[nome].itens.push({t:it?itemTitle(it):nome,p,id:it&&it.id})};
+  add('Capa',null,1);
+  ed.itens.forEach(it=>{const p=L.start[it.id];
+    if(it.tipo==='opiniao')add('Opinião',it,p);
+    else if(it.tipo==='materia')add(it.d.secao||'Notícias',it,p);
+    else if(it.tipo==='cruzadas')add('Cruzadas',it,p);
+    else if(it.tipo==='cadastro')add('Participe',it,p);});
+  add('Contatos',null,T);
+  V.sec=groups;
+  const nav=$('#vSec');
+  nav.innerHTML=groups.map((g,i)=>`<button type="button" data-g="${i}">${esc(g.nome)}${g.itens.length>1?`<small>${g.itens.length}</small>`:''}</button>`).join('');
+  nav.onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;const g=groups[+b.dataset.g];
+    if(g.itens.length===1){closePop();goTo(g.itens[0].p);return}
+    openPop(b,g);};
+}
+function closePop(){const p=$('#vPop');if(p)p.remove()}
+function openPop(btn,g){
+  const was=$('#vPop');closePop();if(was&&was.dataset.g===g.nome)return;
+  const r=btn.getBoundingClientRect(),p=document.createElement('div');
+  p.className='vpop';p.id='vPop';p.dataset.g=g.nome;p.setAttribute('role','menu');
+  p.innerHTML=`<h6>${esc(g.nome)}</h6>`+g.itens.map(x=>`<button type="button" role="menuitem" data-p="${x.p}"><span>${esc(x.t)}</span><b>pág. ${x.p}</b></button>`).join('');
+  document.body.appendChild(p);
+  const w=p.offsetWidth;p.style.top=(r.bottom+4)+'px';p.style.left=Math.max(8,Math.min(window.innerWidth-w-8,r.left))+'px';
+  p.onclick=e=>{const b=e.target.closest('[data-p]');if(b){closePop();goTo(+b.dataset.p)}};
+  setTimeout(()=>document.addEventListener('click',function off(e){if(!e.target.closest('#vPop,.vsec')){closePop();document.removeEventListener('click',off)}}),0);
+}
+function markSection(){
+  if(!V.sec)return;
+  const vp=visiblePages(),pg=vp[vp.length-1]||1,L=V.L;
+  let on=-1;
+  V.sec.forEach((g,i)=>{if(g.itens.some(x=>{if(!x.id)return x.p===pg||vp.includes(x.p);const r=L.range[x.id];return r&&vp.some(p=>p>=r[0]&&p<=r[1])}))on=on<0?i:on});
+  $$('#vSec button').forEach((b,i)=>b.classList.toggle('on',i===on));
+  const a=$('#vSec button.on');if(a){const n=$('#vSec');const l=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2;n.scrollTo({left:l,behavior:'smooth'})}
 }
 function fontsReady(){try{return document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()}catch(e){return Promise.resolve()}}
 function curOrig(){
@@ -1133,6 +1201,7 @@ function updateUI(){
   try{history.replaceState(null,'',h)}catch(e){}
   if(!$('#vPanel').hidden)$$('.th',$('#vPanel')).forEach(t=>t.classList.toggle('act',vp.includes(+t.dataset.p)));
   if(!$('#vReader').hidden)renderReader();
+  markSection();
 }
 function setZoom(z,cx,cy){
   z=Math.max(1,Math.min(3,z));if(z===V.zoom)return;
