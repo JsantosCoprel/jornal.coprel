@@ -174,7 +174,7 @@ button{font:inherit;cursor:pointer}
 .cd-form{display:grid}
 
 /* ================= LEITOR ================= */
-body.v{background:#1c1d2c;overflow:hidden}
+body.v{background:#1c1d2c;overflow:hidden;position:fixed;inset:0}
 .vbar{position:fixed;top:0;left:0;right:0;height:50px;background:var(--navy2);color:#fff;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:20}
 .vbrand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-right:6px}
 .vbrand img{height:34px;width:auto}
@@ -198,7 +198,7 @@ body.v{background:#1c1d2c;overflow:hidden}
 .vpop button:hover,.vpop button:focus-visible{background:#f1f2f7}
 .vpop button b{font:700 12px Sora,sans-serif;color:var(--navy);white-space:nowrap}
 .vpop h6{margin:4px 14px 4px;font:700 11px Sora,sans-serif;color:#6b6a85}
-.stage{position:fixed;top:92px;bottom:52px;left:0;right:0;display:flex;overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 45%,#34365a 0%,#1c1d2c 70%)}
+.stage{position:fixed;top:50px;bottom:52px;left:0;right:0;display:flex;overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 45%,#34365a 0%,#1c1d2c 70%)}
 .stage{touch-action:manipulation}
 .stage.zoom{overflow:auto;cursor:grab}
 .stage.zoom.drag{cursor:grabbing}
@@ -289,7 +289,8 @@ body.v{background:#1c1d2c;overflow:hidden}
   .vbrand span,.vb .lb{display:none}
   .vsel{max-width:118px;font-size:11px}
   .varrow{display:none}
-  #vFs,#vZo,#vView{display:none}
+  #vFs,#vZo,#vView,.vbar a[href="#painel"]{display:none}
+  .vsec{padding:0 6px}
   .vbar{gap:4px;padding:0 8px}
   .vb{padding:8px 7px}
   .vlabel{min-width:0;font-size:11px}
@@ -403,6 +404,16 @@ body.v{background:#1c1d2c;overflow:hidden}
 .reader .mp{position:static;max-width:720px;margin:0 auto;overflow:visible;font-size:var(--rfs,18px)}
 .vlay{font-size:11.5px!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:16px;padding:5px 10px!important}
 
+.vsec{transition:transform .25s ease,opacity .25s ease}
+body.hidesec .vsec,body.secoff .vsec{transform:translateY(-100%);opacity:0;pointer-events:none}
+.stage .bookwrap{padding-top:52px;transition:padding-top .25s ease}
+body.secoff .stage .bookwrap{padding-top:10px}
+.stage.fluid .bookwrap,body.secoff .stage.fluid .bookwrap{padding-top:0}
+.stage .mp{padding-top:42px}
+body.secoff .stage .mp{padding-top:0}
+.vsec .hide{flex:none;margin-left:2px;width:34px;height:30px;padding:0!important;justify-content:center;border-radius:50%!important;font-size:15px!important}
+.vpop .ft{border-top:1px solid #e3e3ea;margin-top:6px;padding-top:4px}
+.vpop .ft button{font-family:Sora,sans-serif;font-weight:700;font-size:12.5px;color:var(--navy);justify-content:flex-start}
 /* ================= PAINEL ================= */
 body.a{background:#eef0f4;font-family:Mulish,system-ui,sans-serif;font-size:14px;overflow:hidden}
 .abar{position:fixed;top:0;left:0;right:0;height:56px;background:var(--navy);color:#fff;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:20}
@@ -1019,6 +1030,7 @@ function startViewer(){
     <a class="vbrand" href="#jornal"><img src="${LOGO_B}" alt="Coprel"><span>Informativo<b>Coprel</b></span></a>
     <label class="sr" for="vEd">Edição</label><select id="vEd" class="vsel">${opts}</select>
     <span class="vsp"></span>
+    <button class="vb" id="vSecB" title="Ir para uma seção" aria-haspopup="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lb">Seções</span></button>
     <button class="vb" id="vIdx" title="Ver todas as páginas">${I.grid}<span class="lb">Páginas</span></button>
     <button class="vb" id="vView" title="Alternar entre uma página grande e o jornal aberto"></button>
     <button class="vb" id="vZo" title="Diminuir zoom">${I.zout}</button>
@@ -1053,6 +1065,8 @@ function startViewer(){
   $('#vZi').onclick=()=>setZoom(V.zoom+.5);
   $('#vZo').onclick=()=>setZoom(V.zoom-.5);
   $('#vIdx').onclick=togglePanel;
+  $('#vSecB').onclick=e=>{e.stopPropagation();if(V.sec)openPop(e.currentTarget,V.sec,'all',true)};
+  applySecPref();
   $('#vView').onclick=()=>{const o=curOrig();const one=LS.get('icm_view')==='uma';LS.set('icm_view',one?'duas':'uma');V.zoom=1;build(o);toast(one?'Jornal aberto: duas páginas lado a lado':'Uma página por vez, em tamanho grande. Role para ler.')};
   $('#vLay').onclick=()=>{const o=curOrig();const orig=LS.get('icm_layout')==='original';LS.set('icm_layout',orig?'leitura':'original');build(o);toast(orig?'Modo leitura: matérias ajustadas à tela do celular':'Página original, igual ao jornal impresso')};
   $('#vRead').onclick=openReader;
@@ -1073,8 +1087,9 @@ function buildSections(){
   add('Contatos',null,T);
   V.sec=groups;
   const nav=$('#vSec');
-  nav.innerHTML=groups.map((g,i)=>`<button type="button" data-g="${i}">${esc(g.nome)}${g.itens.length>1?`<small>${g.itens.length}</small>`:''}</button>`).join('')+`<button type="button" class="more" data-more>Mais seções ▾</button>`;
+  nav.innerHTML=groups.map((g,i)=>`<button type="button" data-g="${i}">${esc(g.nome)}${g.itens.length>1?`<small>${g.itens.length}</small>`:''}</button>`).join('')+`<button type="button" class="more" data-more>Mais seções ▾</button><button type="button" class="hide" data-hide title="Esconder a barra de seções" aria-label="Esconder a barra de seções">✕</button>`;
   nav.onclick=e=>{
+    if(e.target.closest('[data-hide]')){setSecOff(true);toast('Barra de seções escondida. Use o botão Seções no topo para voltar a ela.');return}
     const m=e.target.closest('[data-more]');if(m){openPop(m,(V.hiddenG||[]).map(i=>groups[i]),'Mais seções');return}
     const b=e.target.closest('[data-g]');if(!b)return;const g=groups[+b.dataset.g];
     if(g.itens.length===1){closePop();goTo(g.itens[0].p);return}
@@ -1085,21 +1100,25 @@ function fitSections(){
   const nav=$('#vSec');if(!nav||!V.sec)return;
   const bs=$$('[data-g]',nav),more=$('[data-more]',nav);
   bs.forEach(b=>b.hidden=false);more.hidden=false;
-  const avail=nav.clientWidth-28,mw=more.offsetWidth+6;let used=0;V.hiddenG=[];
+  const hb=$('[data-hide]',nav);
+  const avail=nav.clientWidth-28-(hb?hb.offsetWidth+6:0),mw=more.offsetWidth+6;let used=0;V.hiddenG=[];
   bs.forEach((b,i)=>{used+=b.offsetWidth+4;if(used>avail-mw)V.hiddenG.push(i)});
   if(!V.hiddenG.length){more.hidden=true}else{let u=0;bs.forEach((b,i)=>{u+=b.offsetWidth+4});V.hiddenG.forEach(i=>bs[i].hidden=true)}
   markSection();
 }
 function closePop(){const p=$('#vPop');if(p)p.remove()}
-function openPop(btn,gs,key){
+function secOff(){const v=LS.get('icm_secoff');return v==null?window.innerWidth<=760:v==='1'}
+function applySecPref(){document.body.classList.toggle('secoff',secOff())}
+function setSecOff(off){LS.set('icm_secoff',off?'1':'0');applySecPref();closePop();setTimeout(fitSections,300)}
+function openPop(btn,gs,key,foot){
   const was=$('#vPop');closePop();if(was&&was.dataset.g===key)return;
   const r=btn.getBoundingClientRect(),p=document.createElement('div');
   p.className='vpop';p.id='vPop';p.dataset.g=key;p.setAttribute('role','menu');
-  p.innerHTML=gs.map(g=>`<h6>${esc(g.nome)}</h6>`+g.itens.map(x=>`<button type="button" role="menuitem" data-p="${x.p}"><span>${esc(x.t)}</span><b>pág. ${x.p}</b></button>`).join('')).join('');
+  p.innerHTML=gs.map(g=>`<h6>${esc(g.nome)}</h6>`+g.itens.map(x=>`<button type="button" role="menuitem" data-p="${x.p}"><span>${esc(x.t)}</span><b>pág. ${x.p}</b></button>`).join('')).join('')+(foot?`<div class="ft"><button type="button" data-sectog>${secOff()?'Mostrar a barra de seções':'Esconder a barra de seções'}</button></div>`:'');
   document.body.appendChild(p);
   const w=p.offsetWidth;p.style.top=(r.bottom+4)+'px';p.style.left=Math.max(8,Math.min(window.innerWidth-w-8,r.left))+'px';
-  p.onclick=e=>{const b=e.target.closest('[data-p]');if(b){closePop();goTo(+b.dataset.p)}};
-  setTimeout(()=>document.addEventListener('click',function off(e){if(!e.target.closest('#vPop,.vsec')){closePop();document.removeEventListener('click',off)}}),0);
+  p.onclick=e=>{if(e.target.closest('[data-sectog]')){setSecOff(!secOff());return}const b=e.target.closest('[data-p]');if(b){closePop();goTo(+b.dataset.p)}};
+  setTimeout(()=>document.addEventListener('click',function off(e){if(!e.target.closest('#vPop,.vsec,#vSecB')){closePop();document.removeEventListener('click',off)}}),0);
 }
 function markSection(){
   if(!V.sec)return;
@@ -1193,13 +1212,13 @@ function goSpread(t){
   });
   const total=(idx.length-1)*90+900;
   V.cur=t;
-  $('#stage').scrollTo({top:0,behavior:'smooth'});
+  $('#stage').scrollTo({top:0,behavior:'smooth'});document.body.classList.remove('hidesec');
   const b=$('#book');
   b.classList.toggle('c-front',t===0);b.classList.toggle('c-back',t===L&&V.n%2===0);
   setTimeout(()=>{V.leaves.forEach(l=>l.classList.remove('turn'));setZ();V.busy=false;},total+30);
   updateUI();
 }
-function topOf(el){const m=el&&el.querySelector('.mp');if(m)m.scrollTop=0}
+function topOf(el){const m=el&&el.querySelector('.mp');if(m)m.scrollTop=0;document.body.classList.remove('hidesec')}
 function goSingle(t){
   t=Math.max(0,Math.min(V.n-1,t));
   if(t===V.cur||V.busy)return;
@@ -1255,6 +1274,13 @@ function setZoom(z,cx,cy){
 function bindStage(){
   const st=$('#stage');
   let sx=0,sy=0,t0=0,drag=null,moved=false;
+  const lastY=new WeakMap();
+  st.addEventListener('scroll',e=>{
+    const t=e.target,y=t.scrollTop||0,ly=lastY.get(t)||0;
+    if(y>ly+8&&y>60){document.body.classList.add('hidesec');closePop()}
+    else if(y<ly-8||y<30)document.body.classList.remove('hidesec');
+    lastY.set(t,y);
+  },true);
   let clickT=null,lastTap=0;
   st.addEventListener('click',e=>{
     if(moved){moved=false;return}
